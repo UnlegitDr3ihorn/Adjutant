@@ -1,0 +1,55 @@
+name: Fehler melden
+description: Einen Fehler oder ein unerwartetes Verhalten in JARVIS melden
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Testen! Bitte teile **keine Passwörter, Tokens, Webhook-URLs oder privaten Dateipfade**.
+  - type: input
+    id: version
+    attributes:
+      label: JARVIS-Version
+      description: Welche Version nutzt du? (Siehst du unter Steuerung → Diagnose oder beim Setup-Namen.)
+      placeholder: "z. B. 0.5.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Bereich
+      options:
+        - Übersicht / Zentrale
+        - Suchleiste (Strg+J)
+        - Discord / Voice
+        - Spotify
+        - Audio / App-Mixer / Mini-HUD
+        - Timer / Protokolle / Szenen
+        - Tasten / Kürzel / Dimmer
+        - KI / Whisper
+        - Installer / Update
+        - Sonstiges
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Was ist passiert?
+      description: Kurze Beschreibung des Fehlers und was du stattdessen erwartet hast.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zum Nachstellen
+      description: Wie lässt sich das Problem auslösen?
+      placeholder: |
+        1. Zentrale öffnen (F2)
+        2. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnosebericht / Log-Auszug (optional)
+      description: Falls vorhanden, kopiere den Diagnosebericht (`Steuerung → Diagnose`) oder die relevanten Zeilen aus `%LOCALAPPDATA%\jarvis\jarvis.log` (`Steuerung → Log`). Keine Geheimnisse oder privaten Namen einfügen.
+      render: text

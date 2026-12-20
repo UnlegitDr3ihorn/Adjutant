@@ -1,11 +1,11 @@
-# JARVIS · v0.5.0
+# JARVIS · v0.6.0
 
-**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/raw/refs/tags/v0.5.0/JARVIS-Setup-0.5.0.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/archive/refs/tags/v0.5.0.zip)
+**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/raw/refs/tags/v0.6.0/JARVIS-Setup-0.6.0.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/archive/refs/tags/v0.6.0.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/issues/new/choose)
 
 ## Installieren oder aktualisieren
 
 1. Beende eine laufende Version über das JARVIS-Symbol neben der Windows-Uhr. Offene Timer enden dabei.
-2. Starte **JARVIS-Setup-0.5.0.exe** mit deinem üblichen Windows-Konto. Das Setup funktioniert nach dem Herunterladen offline. Bei einem Update ist keine vorherige Deinstallation nötig.
+2. Starte **JARVIS-Setup-0.6.0.exe** mit deinem üblichen Windows-Konto. Das Setup funktioniert nach dem Herunterladen offline. Bei einem Update ist keine vorherige Deinstallation nötig.
 3. Öffne JARVIS im Startmenü. **Strg+J** öffnet die Leiste. Drücke **F2** für die Zentrale. Mit `hilfe` siehst du die Befehle.
 
 Eine alte, manuell entpackte Kopie bleibt an ihrem bisherigen Ort. Nach der Umstellung nur die neue Installation verwenden. Der Installer ist nicht digital signiert. Bei unklarer Herkunft bitte nicht starten.
@@ -14,12 +14,19 @@ Eine alte, manuell entpackte Kopie bleibt an ihrem bisherigen Ort. Nach der Umst
 
 Für die lokalen Funktionen brauchst du weder Phoenix noch BetterDiscord. Die Online-Funktionen brauchen deine eigenen Anmeldungen und die jeweilige Freigabe. Die App schützt die Anmeldedateien beim ersten Start im Windows-Profil. Der Datenordner `%LOCALAPPDATA%\jarvis` bleibt bei Updates und beim Deinstallieren erhalten. Auf einem neuen Gerät ist eine neue Anmeldung nötig.
 
+## Fehler melden
+
+Probleme oder Abstürze kannst du direkt unter [Fehler melden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/issues/new/choose) eintragen:
+
+- **Diagnosebericht:** In der Zentrale unter **Steuerung → Diagnose** oder in der Leiste mit `diagnose kopieren` (ohne Tokens, Namen oder Pfade).
+- **Laufzeit-Log:** Unter `%LOCALAPPDATA%\jarvis\jarvis.log` (bzw. **Steuerung → Log**, Tray-Menü → **Logdatei öffnen** oder `log` in der Leiste). Vor dem Einfügen bitte prüfen, dass keine privaten Angaben enthalten sind.
+
 ## Datei überprüfen
 
-SHA-256 von `JARVIS-Setup-0.5.0.exe`
+SHA-256 von `JARVIS-Setup-0.6.0.exe`
 
 ```text
-90150b8778bc2a359316592a2dce659e272d9051150fd6d8d348cf2cc14ac6a8
+f7f0abbe5b992e638cbd0f7c8dbe283ffe1dffb68eb0899461a93e444ea287c6
 ```
 
-Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\JARVIS-Setup-0.5.0.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
+Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\JARVIS-Setup-0.6.0.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
