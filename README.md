@@ -1,11 +1,11 @@
-# JARVIS · v0.6.0
+# JARVIS · v0.6.5
 
-**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/raw/refs/tags/v0.6.0/JARVIS-Setup-0.6.0.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/archive/refs/tags/v0.6.0.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/issues/new/choose)
+**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/raw/refs/tags/v0.6.5/JARVIS-Setup-0.6.5.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/archive/refs/tags/v0.6.5.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/issues/new/choose)
 
 ## Installieren oder aktualisieren
 
 1. Beende eine laufende Version über das JARVIS-Symbol neben der Windows-Uhr. Offene Timer enden dabei.
-2. Starte **JARVIS-Setup-0.6.0.exe** mit deinem üblichen Windows-Konto. Das Setup funktioniert nach dem Herunterladen offline. Bei einem Update ist keine vorherige Deinstallation nötig.
+2. Starte **JARVIS-Setup-0.6.5.exe** mit deinem üblichen Windows-Konto. Das Setup funktioniert nach dem Herunterladen offline. Bei einem Update ist keine vorherige Deinstallation nötig.
 3. Öffne JARVIS im Startmenü. **Strg+J** öffnet die Leiste. Drücke **F2** für die Zentrale. Mit `hilfe` siehst du die Befehle.
 
 Eine alte, manuell entpackte Kopie bleibt an ihrem bisherigen Ort. Nach der Umstellung nur die neue Installation verwenden. Der Installer ist nicht digital signiert. Bei unklarer Herkunft bitte nicht starten.
@@ -23,10 +23,10 @@ Probleme oder Abstürze kannst du direkt unter [Fehler melden](https://github.co
 
 ## Datei überprüfen
 
-SHA-256 von `JARVIS-Setup-0.6.0.exe`
+SHA-256 von `JARVIS-Setup-0.6.5.exe`
 
 ```text
-f7f0abbe5b992e638cbd0f7c8dbe283ffe1dffb68eb0899461a93e444ea287c6
+c14a4cd9c62705987fd124d63f0f5cf0587457e75c8621b58812a4f34f0c5705
 ```
 
-Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\JARVIS-Setup-0.6.0.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
+Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\JARVIS-Setup-0.6.5.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
