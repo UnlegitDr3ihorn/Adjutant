@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Tiefsee",
+  "autor": "Adjutant",
+  "text": "Dunkles Wasser mit leisen Wellen",
+  "farben": {
+    "hintergrund": "#03101a",
+    "flaeche": "#07202f",
+    "text": "#e4f6fb",
+    "akzent": "#29c8e0",
+    "zweit": "#5f9bff",
+    "gruen": "#56e0a8",
+    "gold": "#ffd07a",
+    "rot": "#ff8b86"
+  },
+  "schrift": "Segoe UI",
+  "ecken": 140,
+  "muster": "wellen",
+  "muster_staerke": 65,
+  "kacheln": 80
+}

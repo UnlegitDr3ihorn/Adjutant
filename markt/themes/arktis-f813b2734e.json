@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Arktis",
+  "autor": "Adjutant",
+  "text": "Helles Eisblau, klar und ruhig",
+  "farben": {
+    "hintergrund": "#e6eff6",
+    "flaeche": "#f8fbfe",
+    "text": "#1b2c3d",
+    "akzent": "#1273a8",
+    "zweit": "#5b58c4",
+    "gruen": "#14805c",
+    "gold": "#8f6400",
+    "rot": "#bf3a4a"
+  },
+  "schrift": "Segoe UI",
+  "ecken": 100,
+  "muster": "wellen",
+  "muster_staerke": 45,
+  "kacheln": 90
+}

@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Papier",
+  "autor": "Adjutant",
+  "text": "Hell wie ein Notizbuch, mit Tinte geschrieben",
+  "farben": {
+    "hintergrund": "#efe8db",
+    "flaeche": "#fbf7ee",
+    "text": "#2c2620",
+    "akzent": "#a4452c",
+    "zweit": "#35618e",
+    "gruen": "#3c7a48",
+    "gold": "#8a6200",
+    "rot": "#b03a2e"
+  },
+  "schrift": "Georgia",
+  "ecken": 40,
+  "muster": "punkte",
+  "muster_staerke": 45,
+  "kacheln": 100
+}

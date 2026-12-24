@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Terminal",
+  "autor": "Adjutant",
+  "text": "Alter Bernstein-Monitor, eckig und mit Bildzeilen",
+  "farben": {
+    "hintergrund": "#0a0702",
+    "flaeche": "#140e05",
+    "text": "#ffdca8",
+    "akzent": "#ffb000",
+    "zweit": "#ff7a1a",
+    "gruen": "#c6e04a",
+    "gold": "#ffe08a",
+    "rot": "#ff6a4a"
+  },
+  "schrift": "Consolas",
+  "ecken": 0,
+  "muster": "zeilen",
+  "muster_staerke": 60,
+  "kacheln": 92
+}

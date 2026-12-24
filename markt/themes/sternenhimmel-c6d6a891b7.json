@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Sternenhimmel",
+  "autor": "Adjutant",
+  "text": "Klare Nacht, die Kacheln wie aus Glas",
+  "farben": {
+    "hintergrund": "#04060f",
+    "flaeche": "#0b1022",
+    "text": "#eef2ff",
+    "akzent": "#8fb4ff",
+    "zweit": "#ffd9a0",
+    "gruen": "#79e2b4",
+    "gold": "#ffd27a",
+    "rot": "#ff92a2"
+  },
+  "schrift": "Calibri",
+  "ecken": 110,
+  "muster": "sterne",
+  "muster_staerke": 80,
+  "kacheln": 72
+}

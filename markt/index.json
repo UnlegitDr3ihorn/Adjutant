@@ -1,0 +1,1931 @@
+{
+ "format": 1,
+ "mods": [
+  {
+   "id": "discord",
+   "fassung": "1.0.0",
+   "woerter": [],
+   "name": "Discord",
+   "text": "Mikro, Ton, Kanal wechseln und auflegen, direkt über dein laufendes Discord.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e8f2",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/discord-b0bedee0bc.zip",
+   "sha256": "b0bedee0bc8bd23b13ec14c565502f87e1727f83502bc58913cb2f5625c847b2",
+   "bytes": 770511
+  },
+  {
+   "id": "lautstaerke",
+   "fassung": "1.0.0",
+   "woerter": [
+    "lautstärke",
+    "lautstaerke",
+    "volume"
+   ],
+   "name": "Lautstärke pro Person",
+   "text": "Jede Person im Kanal einzeln lauter oder leiser stellen.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e716",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/lautstaerke-03c4ae0e4a.zip",
+   "sha256": "03c4ae0e4a3bd18c07d27ec4c2921c3cd21a157211f2fa5e96b10b37ced9b09a",
+   "bytes": 724080
+  },
+  {
+   "id": "radar",
+   "fassung": "1.0.0",
+   "woerter": [],
+   "name": "Radar",
+   "text": "Zeigt, in welchem Kanal gerade wer ist. Ohne Radar findest du Kanäle weiter über ihren Namen.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "ec05",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "nutzt": [
+    "favoriten"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/radar-cdd4178409.zip",
+   "sha256": "cdd41784091aa7700ef4a01006dc6f533d35484c91ff2013eb9d187dbc8448b7",
+   "bytes": 723307
+  },
+  {
+   "id": "favoriten",
+   "fassung": "1.0.0",
+   "woerter": [
+    "favoriten",
+    "favorit",
+    "verlauf"
+   ],
+   "name": "Favoriten & Verlauf",
+   "text": "Merkt sich Lieblingskanäle und wo du zuletzt warst.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e734",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/favoriten-abf543c3d1.zip",
+   "sha256": "abf543c3d1d0719c96ad8f11f9e91fe8cc102abe226a30bb05ffa20da86695e6",
+   "bytes": 725026
+  },
+  {
+   "id": "favoriten-hinweise",
+   "fassung": "1.0.0",
+   "woerter": [],
+   "name": "Favoriten-Hinweise",
+   "text": "Meldet, wenn jemand in einen deiner Lieblingskanäle kommt.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e735",
+   "autor": "Adjutant",
+   "braucht": [
+    "favoriten"
+   ],
+   "nutzt": [
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/favoriten-hinweise-c8d530bc9d.zip",
+   "sha256": "c8d530bc9d48075beeb06c8e6affaa7c64b84c02f3df9e326f91869d6d8ae4d6",
+   "bytes": 723890
+  },
+  {
+   "id": "kanal-hinweise",
+   "fassung": "1.0.0",
+   "woerter": [],
+   "name": "Kommen & Gehen",
+   "text": "Meldet, wer deinem Kanal beitritt oder ihn verlässt.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e8fa",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "nutzt": [
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/kanal-hinweise-543b86d6c5.zip",
+   "sha256": "543b86d6c5ca6b366542e1c7c0ec8170c5ba574905c790d93b6514bd6f0309b9",
+   "bytes": 723860
+  },
+  {
+   "id": "logbuch",
+   "fassung": "1.0.0",
+   "woerter": [
+    "logbuch",
+    "anrufe",
+    "statistik",
+    "stats",
+    "einblicke",
+    "rückblick",
+    "rueckblick",
+    "chronik"
+   ],
+   "name": "Logbuch & Rückblick",
+   "text": "Hält fest, wie lange du in welchem Kanal warst, und zeigt deine letzten Wochen.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e81c",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/logbuch-0d8da94c69.zip",
+   "sha256": "0d8da94c6974ad18034721bb2ff3ad6b5b10273c6e146758950dd37a965e730b",
+   "bytes": 724290
+  },
+  {
+   "id": "gleich-zurueck",
+   "fassung": "1.0.0",
+   "woerter": [
+    "brb",
+    "da"
+   ],
+   "name": "Gleich zurück",
+   "text": "Schaltet Mikro und Ton ab, solange du kurz weg bist, und stellt danach alles zurück.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "ec32",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "nutzt": [
+    "timer"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/gleich-zurueck-d3475b6903.zip",
+   "sha256": "d3475b69034519238b2da512787aa440464894b591841c2e7774d8fe08814c09",
+   "bytes": 723788
+  },
+  {
+   "id": "kanalwecker",
+   "fassung": "1.0.0",
+   "woerter": [
+    "bescheid",
+    "kanalwecker"
+   ],
+   "name": "Kanalwecker",
+   "text": "Sagt Bescheid, sobald genug Leute in einem Kanal sind.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "ea8f",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "nutzt": [
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/kanalwecker-99689632a6.zip",
+   "sha256": "99689632a68e675533a12b9dfac69d94a6359ba7c58f0d55e0c8145974b7a3b0",
+   "bytes": 723891
+  },
+  {
+   "id": "personenwecker",
+   "fassung": "1.0.0",
+   "woerter": [
+    "warte",
+    "person"
+   ],
+   "name": "Personen-Wecker",
+   "text": "Sagt einmal Bescheid, sobald eine bestimmte Person da ist.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e77b",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "nutzt": [
+    "radar",
+    "favoriten",
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/personenwecker-eff3ed2a10.zip",
+   "sha256": "eff3ed2a10001f85c3e4b132b2b3fd59dae638640da913f905abf963c4e4c83a",
+   "bytes": 723906
+  },
+  {
+   "id": "einschlaf-waechter",
+   "fassung": "1.0.0",
+   "woerter": [
+    "allein",
+    "einschlaf",
+    "waechter",
+    "wächter"
+   ],
+   "name": "Einschlaf-Wächter",
+   "text": "Warnt oder legt auf, wenn du allein im Kanal zurückbleibst.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e708",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "nutzt": [
+    "spotify"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/einschlaf-waechter-d9c14813c6.zip",
+   "sha256": "d9c14813c6d832f3b83a4c285850187f55eef541859c98a0ae0b91619e2bb44e",
+   "bytes": 725057
+  },
+  {
+   "id": "spotify",
+   "fassung": "1.0.0",
+   "woerter": [
+    "spotify",
+    "play",
+    "musik",
+    "gerät",
+    "geraet",
+    "geräte",
+    "geraete",
+    "devices",
+    "device",
+    "spring",
+    "springe",
+    "spule",
+    "spulen",
+    "seek",
+    "wiederholen",
+    "repeat",
+    "loop",
+    "song",
+    "lied",
+    "track",
+    "teilen"
+   ],
+   "name": "Spotify",
+   "text": "Musik suchen und steuern, auf jedem Gerät, das bei Spotify angemeldet ist.",
+   "gruppe": "Musik",
+   "farbe": "gruen",
+   "zeichen": "e8d6",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/spotify-cc4f2f60c9.zip",
+   "sha256": "cc4f2f60c968f0832c486e67f9998eb00dd9ca43b051159ccf2aea8d4c40c976",
+   "bytes": 799641
+  },
+  {
+   "id": "spotify-studio",
+   "fassung": "1.0.0",
+   "woerter": [
+    "musikdeck",
+    "playlists",
+    "spotify-studio",
+    "studio"
+   ],
+   "name": "Spotify-Studio",
+   "text": "Die große Musikseite mit Cover, Playlists und Warteschlange.",
+   "gruppe": "Musik",
+   "farbe": "gruen",
+   "zeichen": "e93c",
+   "autor": "Adjutant",
+   "braucht": [
+    "spotify"
+   ],
+   "nutzt": [
+    "wellen",
+    "eigener-player",
+    "audiogeraet",
+    "app-mixer"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/spotify-studio-b7a953a96e.zip",
+   "sha256": "b7a953a96ea81adca68581fd9e6ef4d5708e4591c0bfcea942764cdeec4e315d",
+   "bytes": 724080
+  },
+  {
+   "id": "wellen",
+   "fassung": "1.0.0",
+   "woerter": [],
+   "name": "Wellen",
+   "text": "Lässt die Wellen um das Cover zur Musik tanzen. Hört dafür nur das Musikprogramm.",
+   "gruppe": "Musik",
+   "farbe": "gruen",
+   "zeichen": "e9d9",
+   "autor": "Adjutant",
+   "braucht": [
+    "spotify-studio"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/wellen-c0a91b5b60.zip",
+   "sha256": "c0a91b5b601768c45b707c9498d3464029b45dec23bea878decad12ba2b4ff43",
+   "bytes": 723499
+  },
+  {
+   "id": "eigener-player",
+   "fassung": "1.0.0",
+   "woerter": [
+    "player",
+    "musikplayer",
+    "soloist",
+    "spotifast"
+   ],
+   "name": "Eigener Player",
+   "text": "Spielt Musik über Soloist, ohne dass die Spotify-App offen ist.",
+   "gruppe": "Musik",
+   "farbe": "gruen",
+   "zeichen": "e768",
+   "autor": "Adjutant",
+   "braucht": [
+    "spotify"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/eigener-player-11943dcdcf.zip",
+   "sha256": "11943dcdcf2e56fffe89ad637a37ad004eacaf429e3c7526dfb4469a6551339c",
+   "bytes": 725795
+  },
+  {
+   "id": "app-mixer",
+   "fassung": "1.0.0",
+   "woerter": [
+    "app",
+    "mixer"
+   ],
+   "name": "App-Mixer",
+   "text": "Stellt einzelne Programme in Windows lauter, leiser oder stumm.",
+   "gruppe": "Ton & Bild",
+   "farbe": "zweit",
+   "zeichen": "e9e9",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/app-mixer-0bf024780c.zip",
+   "sha256": "0bf024780c2d6483c26cbb220d74601cb350aca069acb3441116fa0c87d600c8",
+   "bytes": 725359
+  },
+  {
+   "id": "audiogeraet",
+   "fassung": "1.0.0",
+   "woerter": [
+    "audio",
+    "ausgabe"
+   ],
+   "name": "Audiogerät",
+   "text": "Wechselt zwischen Headset und Boxen.",
+   "gruppe": "Ton & Bild",
+   "farbe": "zweit",
+   "zeichen": "e7f6",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/audiogeraet-1243907238.zip",
+   "sha256": "12439072380321fbc36fc09a078bd9ade79022f618c33af8af7ffeb0b17d6ca4",
+   "bytes": 724115
+  },
+  {
+   "id": "ducking",
+   "fassung": "1.0.0",
+   "woerter": [
+    "ducking",
+    "autoducking"
+   ],
+   "name": "Auto-Ducking",
+   "text": "Macht die Musik leiser, sobald im Kanal jemand spricht.",
+   "gruppe": "Ton & Bild",
+   "farbe": "zweit",
+   "zeichen": "e993",
+   "autor": "Adjutant",
+   "braucht": [
+    "discord"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/ducking-2a2bcd33b9.zip",
+   "sha256": "2a2bcd33b99732c828e517af90f2f9d892956c2e2ae458e96a74246395222589",
+   "bytes": 726278
+  },
+  {
+   "id": "mini-hud",
+   "fassung": "1.0.0",
+   "woerter": [
+    "hud",
+    "overlay"
+   ],
+   "name": "Mini-HUD",
+   "text": "Kleine Anzeige über dem Spiel: wer spricht, Mikro aus, Timer und neuer Song.",
+   "gruppe": "Ton & Bild",
+   "farbe": "zweit",
+   "zeichen": "e7b3",
+   "autor": "Adjutant",
+   "nutzt": [
+    "discord",
+    "timer",
+    "spotify"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/mini-hud-f2c3730e88.zip",
+   "sha256": "f2c3730e88c438c76a2ae68fa43874dfc91a433c9455218f5a9b110fb3664ed1",
+   "bytes": 728350
+  },
+  {
+   "id": "dimmer",
+   "fassung": "1.0.0",
+   "woerter": [
+    "dimmen",
+    "dimmer",
+    "kino"
+   ],
+   "name": "Bildschirm-Dimmer",
+   "text": "Dunkelt die anderen Bildschirme ab.",
+   "gruppe": "Ton & Bild",
+   "farbe": "zweit",
+   "zeichen": "e706",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/dimmer-d36e8d6cd5.zip",
+   "sha256": "d36e8d6cd5dcf69cdc6f802f2ae33467ad6d866d037d1bc2ef06cc5aa96f324a",
+   "bytes": 723253
+  },
+  {
+   "id": "spiele",
+   "fassung": "1.0.0",
+   "woerter": [
+    "spiele",
+    "spiel",
+    "tag",
+    "tags",
+    "versteckt",
+    "verstecken",
+    "spielefavorit",
+    "spielefavoriten",
+    "spielfavorit",
+    "spieleordner",
+    "spielordner"
+   ],
+   "name": "Spiele",
+   "text": "Findet deine Spiele aus Steam, Epic, Riot, Ubisoft und GOG und startet sie.",
+   "gruppe": "Spielen",
+   "farbe": "rot",
+   "zeichen": "e7fc",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/spiele-ee1491730e.zip",
+   "sha256": "ee1491730e58b904e37033c265eb41ca66868caf6137032cb806e3c72c78fc97",
+   "bytes": 753168
+  },
+  {
+   "id": "spielabend",
+   "fassung": "1.0.0",
+   "woerter": [
+    "spielabend",
+    "spieleabend"
+   ],
+   "name": "Spielabend",
+   "text": "Lost drei Vorschläge aus und macht daraus eine Abstimmung.",
+   "gruppe": "Spielen",
+   "farbe": "rot",
+   "zeichen": "e8b1",
+   "autor": "Adjutant",
+   "braucht": [
+    "spiele"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/spielabend-97786aeb56.zip",
+   "sha256": "97786aeb567d405d87af459c0eac0a89834b027603f4bf5ca56c3ccb5d8a3cee",
+   "bytes": 723645
+  },
+  {
+   "id": "szenen",
+   "fassung": "1.0.0",
+   "woerter": [
+    "szene",
+    "szenen",
+    "spielszene",
+    "spielmodus"
+   ],
+   "name": "Spiel-Szenen",
+   "text": "Stellt beim Spielstart alles passend ein und danach wieder zurück.",
+   "gruppe": "Spielen",
+   "farbe": "rot",
+   "zeichen": "e714",
+   "autor": "Adjutant",
+   "nutzt": [
+    "spiele",
+    "dimmer",
+    "audiogeraet",
+    "spotify",
+    "ducking",
+    "protokolle"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/szenen-0c07758507.zip",
+   "sha256": "0c07758507781c779d1c8f880b780c4399c9df0c32a6180b25724fabfabad098",
+   "bytes": 735335
+  },
+  {
+   "id": "teams",
+   "fassung": "1.0.0",
+   "woerter": [
+    "teams",
+    "wer",
+    "auslosen",
+    "reihenfolge",
+    "münze",
+    "muenze",
+    "coin"
+   ],
+   "name": "Teams & Zufall",
+   "text": "Teams losen, Reihenfolge ziehen, Münze werfen und würfeln.",
+   "gruppe": "Spielen",
+   "farbe": "rot",
+   "zeichen": "e902",
+   "autor": "Adjutant",
+   "nutzt": [
+    "discord"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/teams-422367d4e3.zip",
+   "sha256": "422367d4e33641cbbe34d4a7cf964967188bdb21e0f3a1e72b4768365b6623b3",
+   "bytes": 726853
+  },
+  {
+   "id": "protokolle",
+   "fassung": "1.0.0",
+   "woerter": [
+    "protokoll",
+    "protokolle"
+   ],
+   "name": "Protokolle",
+   "text": "Mehrere Befehle hintereinander, mit einem Namen gestartet.",
+   "gruppe": "Automatik",
+   "farbe": "gold",
+   "zeichen": "e8fd",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/protokolle-85b9333bc3.zip",
+   "sha256": "85b9333bc389912c31825126d63b535d67979b602c4f90b97a68074c85c65b96",
+   "bytes": 735702
+  },
+  {
+   "id": "baukasten",
+   "fassung": "1.0.0",
+   "woerter": [
+    "baukasten",
+    "bausteine"
+   ],
+   "name": "Baukasten",
+   "text": "Protokolle aus Bausteinen zusammenziehen statt tippen.",
+   "gruppe": "Automatik",
+   "farbe": "gold",
+   "zeichen": "e80a",
+   "autor": "Adjutant",
+   "braucht": [
+    "protokolle"
+   ],
+   "nutzt": [
+    "ausloeser"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/baukasten-67bb73d3bd.zip",
+   "sha256": "67bb73d3bd80690b453c4c0d029a39ba882b8c8ae171504da264e6e015b17877",
+   "bytes": 742965
+  },
+  {
+   "id": "ausloeser",
+   "fassung": "1.0.0",
+   "woerter": [
+    "auslöser",
+    "ausloeser",
+    "trigger"
+   ],
+   "name": "Automatische Starts",
+   "text": "Startet Protokolle von selbst: bei einem Spiel, zu einer Uhrzeit oder in einem Kanal.",
+   "gruppe": "Automatik",
+   "farbe": "gold",
+   "zeichen": "e945",
+   "autor": "Adjutant",
+   "braucht": [
+    "protokolle"
+   ],
+   "nutzt": [
+    "spiele",
+    "discord"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/ausloeser-4d1565f198.zip",
+   "sha256": "4d1565f19890c42d982ff35bab73476f15940b14c3b0edabafc255b47d258212",
+   "bytes": 738994
+  },
+  {
+   "id": "tasten",
+   "fassung": "1.0.0",
+   "woerter": [
+    "tasten",
+    "kuerzel",
+    "kürzel",
+    "hotkeys"
+   ],
+   "name": "Tasten-Zentrale",
+   "text": "Eigene Tastenkürzel, die in jedem Programm gelten.",
+   "gruppe": "Automatik",
+   "farbe": "gold",
+   "zeichen": "e765",
+   "autor": "Adjutant",
+   "nutzt": [
+    "protokolle"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/tasten-1ba506cc31.zip",
+   "sha256": "1ba506cc31d3f4e999f6558f82ddafbef4dc91352f1fa64a0ad07aa155b364b8",
+   "bytes": 731476
+  },
+  {
+   "id": "timer",
+   "fassung": "1.0.0",
+   "woerter": [
+    "timer",
+    "wecker",
+    "alarm"
+   ],
+   "name": "Timer & Wecker",
+   "text": "Meldet sich nach einer Zeit oder zu einer Uhrzeit.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e916",
+   "autor": "Adjutant",
+   "nutzt": [
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/timer-abcfdc360b.zip",
+   "sha256": "abcfdc360bbc90dc61821854ad47b82089ef401f5fcf442c828ce616bf63f1a1",
+   "bytes": 725176
+  },
+  {
+   "id": "pomodoro",
+   "fassung": "1.0.0",
+   "woerter": [
+    "pomodoro",
+    "pomo"
+   ],
+   "name": "Pomodoro",
+   "text": "Wechselt von selbst zwischen Fokus und Pause.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e7c1",
+   "autor": "Adjutant",
+   "braucht": [
+    "timer"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/pomodoro-bdcd1cbeec.zip",
+   "sha256": "bdcd1cbeec8d06b8ff4d1a3a032f0c0fcf5be6f6be852e23246e3b6a032e3c92",
+   "bytes": 723525
+  },
+  {
+   "id": "rechner",
+   "fassung": "1.0.0",
+   "woerter": [],
+   "name": "Rechner & Umrechner",
+   "text": "Rechnet und wandelt Einheiten um, während du tippst.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e8ef",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/rechner-fab11593ea.zip",
+   "sha256": "fab11593ea024e55a0ce293665b1f80d9f4f621f3c1aa4629dbd4de31dc77122",
+   "bytes": 723236
+  },
+  {
+   "id": "zeit",
+   "fassung": "1.0.0",
+   "woerter": [
+    "zeit"
+   ],
+   "name": "Zeit für Discord",
+   "text": "Macht aus einer Uhrzeit einen Zeitstempel, den jeder in seiner Zeitzone sieht.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e774",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/zeit-f0f67fc121.zip",
+   "sha256": "f0f67fc12160d945d3f382fdfd9077c77fda84b9c88811b273e90fd97076d5f3",
+   "bytes": 723519
+  },
+  {
+   "id": "notizen",
+   "fassung": "1.0.0",
+   "woerter": [
+    "notiz",
+    "notizen",
+    "notes",
+    "merke",
+    "notizordner"
+   ],
+   "name": "Notizen",
+   "text": "Schreibt kurze Notizen in eine Datei, auf Wunsch in deinen Obsidian-Ordner.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e70b",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/notizen-4dcb61375a.zip",
+   "sha256": "4dcb61375abb42e7935ce8e7dcd0f792569afbc41cc9ea0ffcc03f6cee55af21",
+   "bytes": 724726
+  },
+  {
+   "id": "ki",
+   "fassung": "1.0.0",
+   "woerter": [
+    "frag",
+    "frage",
+    "ki"
+   ],
+   "name": "KI-Fragen",
+   "text": "Beantwortet Fragen über Claude, ChatGPT, Gemini, Ollama oder Wikipedia.",
+   "gruppe": "KI & Sprache",
+   "farbe": "rose",
+   "zeichen": "e99a",
+   "autor": "Adjutant",
+   "nutzt": [
+    "sprache",
+    "whisper",
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/ki-f4e16adcd6.zip",
+   "sha256": "f4e16adcd638a191f3be612edd5a1ac192b490c6c26379d04f6c3206bac4881c",
+   "bytes": 751051
+  },
+  {
+   "id": "sprache",
+   "fassung": "1.0.0",
+   "woerter": [
+    "sätze",
+    "saetze",
+    "sprachbefehle"
+   ],
+   "name": "Sprachsteuerung",
+   "text": "Hört nach einem Tastendruck einen Satz und führt ihn aus.",
+   "gruppe": "KI & Sprache",
+   "farbe": "rose",
+   "zeichen": "e720",
+   "autor": "Adjutant",
+   "nutzt": [
+    "whisper"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/sprache-f4a038e778.zip",
+   "sha256": "f4a038e7788eccdd3eb1660b4d8f196c6036cd53274d3d53965275bc06b74417",
+   "bytes": 751632
+  },
+  {
+   "id": "whisper",
+   "fassung": "1.0.0",
+   "woerter": [
+    "whisper"
+   ],
+   "name": "Whisper",
+   "text": "Genauere Spracherkennung, die ganz auf deinem PC läuft.",
+   "gruppe": "KI & Sprache",
+   "farbe": "rose",
+   "zeichen": "e8c1",
+   "autor": "Adjutant",
+   "braucht": [
+    "sprache"
+   ],
+   "nutzt": [
+    "ki"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/whisper-d8743627c8.zip",
+   "sha256": "d8743627c83c0520782d179bc21d628faa1c9621bb8e2ee1551fcc2baa335d37",
+   "bytes": 765413
+  },
+  {
+   "id": "vorlesen",
+   "fassung": "1.0.0",
+   "woerter": [],
+   "name": "Vorlesen",
+   "text": "Liest Meldungen und Antworten laut vor.",
+   "gruppe": "KI & Sprache",
+   "farbe": "rose",
+   "zeichen": "e789",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/vorlesen-9123a24caa.zip",
+   "sha256": "9123a24caaab45135de4ab2f24349ad8d1094183305c330df8112303c1c4b8af",
+   "bytes": 724168
+  },
+  {
+   "id": "meldungen",
+   "fassung": "1.0.0",
+   "woerter": [
+    "meldung",
+    "meldungsdauer",
+    "benachrichtigung"
+   ],
+   "name": "Eigene Meldungen",
+   "text": "Zeigt Hinweise im Adjutant-Stil. Ohne diesen Mod übernimmt Windows.",
+   "gruppe": "Aussehen",
+   "farbe": "himmel",
+   "zeichen": "e7e7",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/meldungen-a843ea18c0.zip",
+   "sha256": "a843ea18c05238147f3016a8507b42cc8d5db4b98c59c1e7145a50b873f2828b",
+   "bytes": 728628
+  },
+  {
+   "id": "sicherung",
+   "fassung": "1.0.0",
+   "woerter": [
+    "backup",
+    "sicherung"
+   ],
+   "name": "Sicherung",
+   "text": "Speichert deine Einstellungen in einer Datei und lädt sie wieder.",
+   "gruppe": "Aussehen",
+   "farbe": "himmel",
+   "zeichen": "e74e",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/sicherung-97e4b6fb46.zip",
+   "sha256": "97e4b6fb466efc605783c900d39c8f94564a848e6ae0f2ff85c9549ce3901066",
+   "bytes": 750670
+  },
+  {
+   "id": "aufgaben",
+   "fassung": "1.0.0",
+   "woerter": [
+    "todo",
+    "aufgabe",
+    "aufgaben"
+   ],
+   "name": "Aufgaben",
+   "text": "Eine Liste zum Abhaken, direkt aus der Leiste gefüllt.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e9d5",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/aufgaben-b749caec75.zip",
+   "sha256": "b749caec758281089b8071d491d18050342af64807d65b03d85b59e2b96f6609",
+   "bytes": 731613
+  },
+  {
+   "id": "countdown",
+   "fassung": "1.0.0",
+   "woerter": [
+    "countdown",
+    "countdowns"
+   ],
+   "name": "Countdown",
+   "text": "Zählt die Tage bis Release, Urlaub oder Geburtstag und meldet sich, wenn es so weit ist.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e787",
+   "autor": "Adjutant",
+   "nutzt": [
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/countdown-4c20cb651c.zip",
+   "sha256": "4c20cb651c38323069c00a8021c3ebddabb5e0d8f26ba51ea467897da29f3a71",
+   "bytes": 731638
+  },
+  {
+   "id": "textbausteine",
+   "fassung": "1.0.0",
+   "woerter": [
+    "text",
+    "texte",
+    "textbaustein",
+    "textbausteine"
+   ],
+   "name": "Textbausteine",
+   "text": "Kurze Namen für Texte, die du oft schreibst. Setzt Uhrzeit, Kanal oder Song gleich mit ein.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e8d2",
+   "autor": "Adjutant",
+   "nutzt": [
+    "discord",
+    "spotify"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/textbausteine-60e81be51c.zip",
+   "sha256": "60e81be51caefa695e1b2a416586221010992b502391af5913a9f6560c56b1ed",
+   "bytes": 726857
+  },
+  {
+   "id": "pausen",
+   "fassung": "1.0.0",
+   "woerter": [
+    "pausen",
+    "pausencoach"
+   ],
+   "name": "Pausen-Coach",
+   "text": "Merkt, wie lange du ohne Pause sitzt, und erinnert ans Aufstehen. Ist erst an, wenn du eine Zeit wählst.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e805",
+   "autor": "Adjutant",
+   "nutzt": [
+    "vorlesen"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/pausen-babaec48c0.zip",
+   "sha256": "babaec48c0020dea5969b53401f1390e3645ae07138a668a794e602faa050386",
+   "bytes": 724466
+  },
+  {
+   "id": "system",
+   "fassung": "1.0.0",
+   "woerter": [
+    "system",
+    "leistung",
+    "cpu",
+    "ram",
+    "gpu"
+   ],
+   "name": "System-Monitor",
+   "text": "Zeigt Prozessor, Arbeitsspeicher, Grafikkarte und was gerade am meisten rechnet.",
+   "gruppe": "Spielen",
+   "farbe": "rot",
+   "zeichen": "ec4a",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/system-71b38521f8.zip",
+   "sha256": "71b38521f8f18dcc1a7370a1b0ea02f8a5a199f245035d9ad9d8e7bc21024a1f",
+   "bytes": 723741
+  },
+  {
+   "id": "aufwaermen",
+   "fassung": "1.0.0",
+   "woerter": [
+    "aufwärmen",
+    "aufwaermen",
+    "aim",
+    "reaktion",
+    "reaktionstest"
+   ],
+   "name": "Aufwärmen",
+   "text": "Reaktionstest und Zielübung für die Minute vor der ersten Runde.",
+   "gruppe": "Spielen",
+   "farbe": "rot",
+   "zeichen": "f272",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/aufwaermen-f805093237.zip",
+   "sha256": "f805093237803d9f401b6720cfba9d9c34f4df2d02b61ddae2f7640e13612eee",
+   "bytes": 728287
+  },
+  {
+   "id": "anheften",
+   "fassung": "1.0.0",
+   "woerter": [
+    "anheften",
+    "vordergrund"
+   ],
+   "name": "Fenster anheften",
+   "text": "Hält ein Fenster über allen anderen, etwa ein Video neben dem Spiel.",
+   "gruppe": "Ton & Bild",
+   "farbe": "zweit",
+   "zeichen": "e718",
+   "autor": "Adjutant",
+   "nutzt": [
+    "tasten"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/anheften-2cea3bd822.zip",
+   "sha256": "2cea3bd82204e365ea15f79c78eb70ac0ab3629c4c973e8844520586183c1d34",
+   "bytes": 727405
+  },
+  {
+   "id": "pipette",
+   "fassung": "1.0.0",
+   "woerter": [
+    "farbe",
+    "pipette",
+    "farbpipette"
+   ],
+   "name": "Farbpipette",
+   "text": "Nimmt eine Farbe vom Bildschirm auf und kopiert sie als HEX, RGB oder HSL.",
+   "gruppe": "Ton & Bild",
+   "farbe": "zweit",
+   "zeichen": "ef3c",
+   "autor": "Adjutant",
+   "nutzt": [
+    "tasten"
+   ],
+   "schnittstelle": 1,
+   "familie": "adjutant",
+   "stand": "1d6478d0aa38e9",
+   "datei": "mods/pipette-63a3c90b7a.zip",
+   "sha256": "63a3c90b7a987cb31287b58b1795332cdb6bdcdd016acb2dd807c57aacf89fa4",
+   "bytes": 730555
+  },
+  {
+   "id": "stoppuhr",
+   "fassung": "1.0",
+   "woerter": [
+    "stoppuhr",
+    "stopp"
+   ],
+   "name": "Stoppuhr",
+   "text": "Stoppt die Zeit, auch in Runden. Läuft weiter, wenn Adjutant zwischendurch zu ist.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e916",
+   "autor": "Adjutant",
+   "schnittstelle": 1,
+   "datei": "mods/stoppuhr-cf852fdeeb.zip",
+   "sha256": "cf852fdeeb8210e8534eedbe9300731751e5fa1edfa4eb9a41d64eb74a805525",
+   "bytes": 203387
+  },
+  {
+   "id": "mod-vorlage",
+   "fassung": "1.0",
+   "woerter": [
+    "hallo",
+    "afk"
+   ],
+   "name": "Mod-Vorlage",
+   "text": "Zum Abschauen: zeigt alles, was ein eigener Mod kann. Die Anleitung liegt im Ordner daneben.",
+   "gruppe": "Zum Selberbauen",
+   "farbe": "himmel",
+   "zeichen": "ea86",
+   "autor": "Dein Name",
+   "datei": "mods/mod-vorlage-e9bf42ecf5.zip",
+   "sha256": "e9bf42ecf5282134825ae142f8426e64ba7d1791a5f22c73e2978796ec3c6ac6",
+   "bytes": 3505
+  },
+  {
+   "id": "ping",
+   "fassung": "1.0",
+   "woerter": [
+    "ping"
+   ],
+   "name": "Ping",
+   "text": "Zeigt, wie schnell und stabil deine Leitung gerade ist: Router und Internet.",
+   "gruppe": "Spielen",
+   "farbe": "rot",
+   "zeichen": "e701",
+   "autor": "Adjutant",
+   "datei": "mods/ping-478ed626e5.zip",
+   "sha256": "478ed626e57c730fe735e197d8b296b9c782ee06fe86d27fe18af3bdafbab40c",
+   "bytes": 1770
+  },
+  {
+   "id": "schnellsuche",
+   "fassung": "1.0",
+   "woerter": [
+    "yt",
+    "youtube",
+    "wiki",
+    "wikipedia",
+    "steam",
+    "steamshop",
+    "twitch",
+    "karte",
+    "maps",
+    "howlong",
+    "spielzeit"
+   ],
+   "name": "Schnellsuche",
+   "text": "Sucht aus der Leiste direkt bei YouTube, Wikipedia, Steam, Twitch und in der Karte.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e721",
+   "autor": "Adjutant",
+   "datei": "mods/schnellsuche-a7c6e6ec6c.zip",
+   "sha256": "a7c6e6ec6cb30ed3c4fcaa113e506f3f66cc34669325770040affcc0aaa7cc59",
+   "bytes": 875
+  },
+  {
+   "id": "wetter",
+   "fassung": "1.0",
+   "woerter": [
+    "wetter",
+    "himmel"
+   ],
+   "name": "Wetter",
+   "text": "Wetter für deinen Ort, jetzt und die nächsten Tage. Fragt dafür open-meteo.com.",
+   "gruppe": "Alltag",
+   "farbe": "minze",
+   "zeichen": "e753",
+   "autor": "Adjutant",
+   "datei": "mods/wetter-fe4b02fe51.zip",
+   "sha256": "fe4b02fe51d0885ac9808a99bf91a90cf7fa8ddb80e6d8c681aca290ad3c0df3",
+   "bytes": 2621
+  },
+  {
+   "id": "zitatebuch",
+   "fassung": "1.0",
+   "woerter": [
+    "zitat",
+    "zitate"
+   ],
+   "name": "Zitatebuch",
+   "text": "Hält fest, was im Call gesagt wurde, und holt es im besten Moment wieder hervor.",
+   "gruppe": "Discord",
+   "farbe": "akzent",
+   "zeichen": "e8bd",
+   "autor": "Adjutant",
+   "datei": "mods/zitatebuch-5418029b94.zip",
+   "sha256": "5418029b947d4eae76ce03169b08ec55af7cf41adf7d98a7d977a7bf5a962472",
+   "bytes": 1671
+  }
+ ],
+ "themes": [
+  {
+   "id": "amoled",
+   "theme": {
+    "adjutant": "theme",
+    "name": "AMOLED",
+    "autor": "Adjutant",
+    "text": "Tiefschwarz mit hohem Kontrast",
+    "farben": {
+     "hintergrund": "#030406",
+     "flaeche": "#0b0e14",
+     "text": "#f5f8fc",
+     "akzent": "#6eeaf2",
+     "zweit": "#b8a6ff",
+     "gruen": "#6ce6ab",
+     "gold": "#ffcb80",
+     "rot": "#ff8c90",
+     "flaeche_hell": "#141c27",
+     "rand": "#1e2938",
+     "kachel_oben": "#0e131b",
+     "kachel_unten": "#090c11",
+     "reiter": "#112531",
+     "kopf_oben": "#0f1824",
+     "kopf_unten": "#08121b",
+     "kopf_rand": "#1f3646",
+     "reaktor_aussen": "#060a10",
+     "reaktor_innen": "#070d15",
+     "text_leise": "#9aaac0",
+     "text_blass": "#7c8ca2",
+     "leiste": "#06070a",
+     "leiste_auswahl": "#14222e",
+     "leiste_linie": "#202a36",
+     "leiste_akzent": "#60e0f0",
+     "leiste_text": "#f0f4f8",
+     "leiste_leise": "#8a98a8",
+     "leiste_warnung": "#ff7676",
+     "meldung": "#080a0e"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 100,
+    "muster": "keins",
+    "muster_staerke": 50,
+    "kacheln": 100
+   },
+   "datei": "themes/amoled-0afd8dbc31.json",
+   "sha256": "0afd8dbc31e4ff97ba0f83cd3349d898f76448ae5f9deb9ddf63d10cf124f66c",
+   "bytes": 1021
+  },
+  {
+   "id": "arktis",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Arktis",
+    "autor": "Adjutant",
+    "text": "Helles Eisblau, klar und ruhig",
+    "farben": {
+     "hintergrund": "#e6eff6",
+     "flaeche": "#f8fbfe",
+     "text": "#1b2c3d",
+     "akzent": "#1273a8",
+     "zweit": "#5b58c4",
+     "gruen": "#14805c",
+     "gold": "#8f6400",
+     "rot": "#bf3a4a"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 100,
+    "muster": "wellen",
+    "muster_staerke": 45,
+    "kacheln": 90
+   },
+   "datei": "themes/arktis-f813b2734e.json",
+   "sha256": "f813b2734e968063944154cd1a592b626b3466db9f0b56edf5a94295aaf5b052",
+   "bytes": 432
+  },
+  {
+   "id": "bernstein",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Bernstein",
+    "autor": "Adjutant",
+    "text": "Warmes Gold & Bernstein",
+    "farben": {
+     "hintergrund": "#120d09",
+     "flaeche": "#1c150f",
+     "text": "#fbf4ea",
+     "akzent": "#ffbe5c",
+     "zweit": "#e4a8ff",
+     "gruen": "#88e09e",
+     "gold": "#ffd88a",
+     "rot": "#ff8e7d",
+     "flaeche_hell": "#291f16",
+     "rand": "#3f2f20",
+     "kachel_oben": "#201811",
+     "kachel_unten": "#18120c",
+     "reiter": "#362615",
+     "kopf_oben": "#2a1e13",
+     "kopf_unten": "#1c140d",
+     "kopf_rand": "#523b24",
+     "reaktor_aussen": "#19120c",
+     "reaktor_innen": "#1c140d",
+     "text_leise": "#c6b199",
+     "text_blass": "#9e8770",
+     "leiste": "#18120d",
+     "leiste_auswahl": "#382918",
+     "leiste_linie": "#483622",
+     "leiste_akzent": "#ffbe5c",
+     "leiste_text": "#f8eee0",
+     "leiste_leise": "#ac967e",
+     "leiste_warnung": "#f67a6a",
+     "meldung": "#1c150f"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 100,
+    "muster": "keins",
+    "muster_staerke": 50,
+    "kacheln": 100
+   },
+   "datei": "themes/bernstein-f407ab59ac.json",
+   "sha256": "f407ab59acd6bca673ef49641f97aea89e7ffa911d462aa44be1aee48f0e9c0f",
+   "bytes": 1017
+  },
+  {
+   "id": "honigwabe",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Honigwabe",
+    "autor": "Adjutant",
+    "text": "Warmes Gelb auf dunklen Waben",
+    "farben": {
+     "hintergrund": "#12100a",
+     "flaeche": "#1e1a10",
+     "text": "#fbf3dc",
+     "akzent": "#ffc72e",
+     "zweit": "#ff9248",
+     "gruen": "#a8e063",
+     "gold": "#ffe08a",
+     "rot": "#ff7d5c"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 70,
+    "muster": "waben",
+    "muster_staerke": 60,
+    "kacheln": 88
+   },
+   "datei": "themes/honigwabe-861ce81039.json",
+   "sha256": "861ce810390ed48a0f233fa76e3186d7dda6b0a40141fbf8e9c9e1187adf2fae",
+   "bytes": 432
+  },
+  {
+   "id": "karmesin",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Karmesin",
+    "autor": "Adjutant",
+    "text": "Schwarz, Rot und ein Hauch Gold",
+    "farben": {
+     "hintergrund": "#0d0506",
+     "flaeche": "#1b0b0e",
+     "text": "#faeeee",
+     "akzent": "#ff4b55",
+     "zweit": "#ffb35c",
+     "gruen": "#7fdc9c",
+     "gold": "#ffcf70",
+     "rot": "#ff7a6b"
+    },
+    "schrift": "Bahnschrift",
+    "ecken": 35,
+    "muster": "streifen",
+    "muster_staerke": 50,
+    "kacheln": 90
+   },
+   "datei": "themes/karmesin-89c122e76d.json",
+   "sha256": "89c122e76d768b0455882bc0e4655f34732bd44f099e6904ed6fad3cf1996400",
+   "bytes": 439
+  },
+  {
+   "id": "neon",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Neon",
+    "autor": "Adjutant",
+    "text": "Violette Nacht mit Pink und Cyan",
+    "farben": {
+     "hintergrund": "#0a0614",
+     "flaeche": "#150d29",
+     "text": "#f3ecff",
+     "akzent": "#ff3fd0",
+     "zweit": "#2ee6ff",
+     "gruen": "#39f5a5",
+     "gold": "#ffd24d",
+     "rot": "#ff5a7a"
+    },
+    "schrift": "Bahnschrift",
+    "ecken": 55,
+    "muster": "raster",
+    "muster_staerke": 60,
+    "kacheln": 86
+   },
+   "datei": "themes/neon-233453737c.json",
+   "sha256": "233453737c810105f3b353a7674aa17d703349b4fab298fa563867a367e63a2c",
+   "bytes": 434
+  },
+  {
+   "id": "nordlicht",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Nordlicht",
+    "autor": "Adjutant",
+    "text": "Grüne und violette Bänder am Winterhimmel",
+    "farben": {
+     "hintergrund": "#061019",
+     "flaeche": "#0c1c28",
+     "text": "#e8f7f5",
+     "akzent": "#5ff0c0",
+     "zweit": "#a98bff",
+     "gruen": "#7df29b",
+     "gold": "#ffd98a",
+     "rot": "#ff8a9a"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 120,
+    "muster": "nordlicht",
+    "muster_staerke": 75,
+    "kacheln": 74
+   },
+   "datei": "themes/nordlicht-cce9654cd4.json",
+   "sha256": "cce9654cd4054cdd341352d4f9d139839e59572860fe7b67faeb0e1912e0d43a",
+   "bytes": 451
+  },
+  {
+   "id": "papier",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Papier",
+    "autor": "Adjutant",
+    "text": "Hell wie ein Notizbuch, mit Tinte geschrieben",
+    "farben": {
+     "hintergrund": "#efe8db",
+     "flaeche": "#fbf7ee",
+     "text": "#2c2620",
+     "akzent": "#a4452c",
+     "zweit": "#35618e",
+     "gruen": "#3c7a48",
+     "gold": "#8a6200",
+     "rot": "#b03a2e"
+    },
+    "schrift": "Georgia",
+    "ecken": 40,
+    "muster": "punkte",
+    "muster_staerke": 45,
+    "kacheln": 100
+   },
+   "datei": "themes/papier-058bfe6477.json",
+   "sha256": "058bfe64778f8f9b6ead7671b3d91173d5fc66108d6f94895aa8f39f65856ee4",
+   "bytes": 446
+  },
+  {
+   "id": "quellcode",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Quellcode",
+    "autor": "Adjutant",
+    "text": "Grüne Zeichen, die durch die Nacht regnen",
+    "farben": {
+     "hintergrund": "#020703",
+     "flaeche": "#07150a",
+     "text": "#d6ffe0",
+     "akzent": "#00e05a",
+     "zweit": "#a6f58c",
+     "gruen": "#39f58a",
+     "gold": "#ffe27a",
+     "rot": "#ff7a6e"
+    },
+    "schrift": "Consolas",
+    "ecken": 20,
+    "muster": "regen",
+    "muster_staerke": 70,
+    "kacheln": 84
+   },
+   "datei": "themes/quellcode-b517740bb7.json",
+   "sha256": "b517740bb722b686ef67c17a1ecee09151b3503d2d6c6949f8353e132a4ef2e1",
+   "bytes": 445
+  },
+  {
+   "id": "sakura",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Sakura",
+    "autor": "Adjutant",
+    "text": "Hell und zart, mit Kirschblüten",
+    "farben": {
+     "hintergrund": "#fdeef3",
+     "flaeche": "#fffafc",
+     "text": "#4a2a38",
+     "akzent": "#c2376e",
+     "zweit": "#7a5bb5",
+     "gruen": "#2f8f5f",
+     "gold": "#a56a00",
+     "rot": "#c23b3b"
+    },
+    "schrift": "Calibri",
+    "ecken": 150,
+    "muster": "blueten",
+    "muster_staerke": 70,
+    "kacheln": 88
+   },
+   "datei": "themes/sakura-2fcb2db29d.json",
+   "sha256": "2fcb2db29dc869a6014f6c4ad4d3920a8939a780bbb2df2718ece6f7d0a49f75",
+   "bytes": 434
+  },
+  {
+   "id": "smaragd",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Smaragd",
+    "autor": "Adjutant",
+    "text": "Ruhiges Dunkelgrün",
+    "farben": {
+     "hintergrund": "#07110e",
+     "flaeche": "#0e1d18",
+     "text": "#eef8f3",
+     "akzent": "#5ce6b2",
+     "zweit": "#8cd6ff",
+     "gruen": "#82f09a",
+     "gold": "#ffcd7e",
+     "rot": "#ff918d",
+     "flaeche_hell": "#152a23",
+     "rand": "#213e34",
+     "kachel_oben": "#11231d",
+     "kachel_unten": "#0c1914",
+     "reiter": "#133428",
+     "kopf_oben": "#112921",
+     "kopf_unten": "#0a1d17",
+     "kopf_rand": "#244f40",
+     "reaktor_aussen": "#091914",
+     "reaktor_innen": "#0a1d17",
+     "text_leise": "#96bbb0",
+     "text_blass": "#779c90",
+     "leiste": "#0b1713",
+     "leiste_auswahl": "#16342a",
+     "leiste_linie": "#204236",
+     "leiste_akzent": "#52e2a8",
+     "leiste_text": "#e4f4ec",
+     "leiste_leise": "#82a696",
+     "leiste_warnung": "#f67c72",
+     "meldung": "#0d1b16"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 100,
+    "muster": "keins",
+    "muster_staerke": 50,
+    "kacheln": 100
+   },
+   "datei": "themes/smaragd-f4371988f5.json",
+   "sha256": "f4371988f56d268376aab850662943dd88fc580391cfaca74221ff387d254799",
+   "bytes": 1011
+  },
+  {
+   "id": "sternenhimmel",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Sternenhimmel",
+    "autor": "Adjutant",
+    "text": "Klare Nacht, die Kacheln wie aus Glas",
+    "farben": {
+     "hintergrund": "#04060f",
+     "flaeche": "#0b1022",
+     "text": "#eef2ff",
+     "akzent": "#8fb4ff",
+     "zweit": "#ffd9a0",
+     "gruen": "#79e2b4",
+     "gold": "#ffd27a",
+     "rot": "#ff92a2"
+    },
+    "schrift": "Calibri",
+    "ecken": 110,
+    "muster": "sterne",
+    "muster_staerke": 80,
+    "kacheln": 72
+   },
+   "datei": "themes/sternenhimmel-c6d6a891b7.json",
+   "sha256": "c6d6a891b77a627e41c6ada984786a058fee9f114083753d9f1c4568188b8a42",
+   "bytes": 445
+  },
+  {
+   "id": "terminal",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Terminal",
+    "autor": "Adjutant",
+    "text": "Alter Bernstein-Monitor, eckig und mit Bildzeilen",
+    "farben": {
+     "hintergrund": "#0a0702",
+     "flaeche": "#140e05",
+     "text": "#ffdca8",
+     "akzent": "#ffb000",
+     "zweit": "#ff7a1a",
+     "gruen": "#c6e04a",
+     "gold": "#ffe08a",
+     "rot": "#ff6a4a"
+    },
+    "schrift": "Consolas",
+    "ecken": 0,
+    "muster": "zeilen",
+    "muster_staerke": 60,
+    "kacheln": 92
+   },
+   "datei": "themes/terminal-90dc2e0ee2.json",
+   "sha256": "90dc2e0ee24f300fd43cee8674d39e8bf8fedc97fe142baf07c695a98ea75f26",
+   "bytes": 451
+  },
+  {
+   "id": "tiefsee",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Tiefsee",
+    "autor": "Adjutant",
+    "text": "Dunkles Wasser mit leisen Wellen",
+    "farben": {
+     "hintergrund": "#03101a",
+     "flaeche": "#07202f",
+     "text": "#e4f6fb",
+     "akzent": "#29c8e0",
+     "zweit": "#5f9bff",
+     "gruen": "#56e0a8",
+     "gold": "#ffd07a",
+     "rot": "#ff8b86"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 140,
+    "muster": "wellen",
+    "muster_staerke": 65,
+    "kacheln": 80
+   },
+   "datei": "themes/tiefsee-51f8b80781.json",
+   "sha256": "51f8b807813ea50e34515efdb3caa341177513f97abec648b181391c752cc448",
+   "bytes": 435
+  },
+  {
+   "id": "vaporwave",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Vaporwave",
+    "autor": "Adjutant",
+    "text": "Sonnenuntergang aus den Achtzigern",
+    "farben": {
+     "hintergrund": "#170b2e",
+     "flaeche": "#241244",
+     "text": "#fdeaff",
+     "akzent": "#ff71ce",
+     "zweit": "#05d9e8",
+     "gruen": "#05ffa1",
+     "gold": "#fffb96",
+     "rot": "#ff6e91"
+    },
+    "schrift": "Trebuchet MS",
+    "ecken": 130,
+    "muster": "horizont",
+    "muster_staerke": 80,
+    "kacheln": 84
+   },
+   "datei": "themes/vaporwave-e8b2925263.json",
+   "sha256": "e8b2925263d918bd352d017908917fd042798680e630663633136ecb22c00119",
+   "bytes": 445
+  },
+  {
+   "id": "violett",
+   "theme": {
+    "adjutant": "theme",
+    "name": "Violett",
+    "autor": "Adjutant",
+    "text": "Nachtviolett & Eisblau",
+    "farben": {
+     "hintergrund": "#0d0a16",
+     "flaeche": "#161124",
+     "text": "#f4f1fc",
+     "akzent": "#bda4ff",
+     "zweit": "#6ee4ec",
+     "gruen": "#76e4b8",
+     "gold": "#ffc884",
+     "rot": "#ff90a0",
+     "flaeche_hell": "#211a36",
+     "rand": "#322750",
+     "kachel_oben": "#191329",
+     "kachel_unten": "#130e1f",
+     "reiter": "#2a2046",
+     "kopf_oben": "#211838",
+     "kopf_unten": "#141126",
+     "kopf_rand": "#403166",
+     "reaktor_aussen": "#110d1e",
+     "reaktor_innen": "#130f22",
+     "text_leise": "#afa4cc",
+     "text_blass": "#8c80ab",
+     "leiste": "#130f1f",
+     "leiste_auswahl": "#2a2146",
+     "leiste_linie": "#382c56",
+     "leiste_akzent": "#ba9eff",
+     "leiste_text": "#eeeaf8",
+     "leiste_leise": "#9c92b8",
+     "leiste_warnung": "#f87a86",
+     "meldung": "#171225"
+    },
+    "schrift": "Segoe UI",
+    "ecken": 100,
+    "muster": "keins",
+    "muster_staerke": 50,
+    "kacheln": 100
+   },
+   "datei": "themes/violett-c930633505.json",
+   "sha256": "c930633505eef5e2e9f49fd768871a586bae3076f8cc40cfeae439a92790c2e4",
+   "bytes": 1014
+  }
+ ],
+ "sammlungen": [
+  {
+   "mods": [
+    "discord",
+    "lautstaerke",
+    "radar",
+    "favoriten",
+    "favoriten-hinweise",
+    "kanal-hinweise",
+    "logbuch",
+    "gleich-zurueck",
+    "kanalwecker",
+    "personenwecker",
+    "einschlaf-waechter",
+    "spotify",
+    "spotify-studio",
+    "wellen",
+    "eigener-player",
+    "app-mixer",
+    "audiogeraet",
+    "ducking",
+    "mini-hud",
+    "dimmer",
+    "spiele",
+    "spielabend",
+    "szenen",
+    "teams",
+    "protokolle",
+    "baukasten",
+    "ausloeser",
+    "tasten",
+    "timer",
+    "pomodoro",
+    "rechner",
+    "zeit",
+    "notizen",
+    "ki",
+    "sprache",
+    "whisper",
+    "vorlesen",
+    "meldungen",
+    "sicherung",
+    "aufgaben",
+    "countdown",
+    "textbausteine",
+    "pausen",
+    "system",
+    "aufwaermen",
+    "anheften",
+    "pipette"
+   ],
+   "name": "Alles",
+   "text": "Jeder offizielle Mod"
+  },
+  {
+   "mods": [
+    "discord",
+    "lautstaerke",
+    "radar",
+    "favoriten",
+    "favoriten-hinweise",
+    "kanal-hinweise",
+    "gleich-zurueck",
+    "kanalwecker",
+    "personenwecker",
+    "spotify",
+    "eigener-player",
+    "app-mixer",
+    "audiogeraet",
+    "ducking",
+    "mini-hud",
+    "dimmer",
+    "spiele",
+    "spielabend",
+    "szenen",
+    "teams",
+    "protokolle",
+    "baukasten",
+    "ausloeser",
+    "tasten",
+    "timer",
+    "meldungen",
+    "system",
+    "aufwaermen",
+    "anheften"
+   ],
+   "name": "Zocken",
+   "text": "Discord, Spiele, HUD und Musik"
+  },
+  {
+   "mods": [
+    "spotify",
+    "spotify-studio",
+    "wellen",
+    "eigener-player",
+    "app-mixer",
+    "audiogeraet",
+    "tasten",
+    "meldungen"
+   ],
+   "name": "Nur Musik",
+   "text": "Spotify, Studio und Player"
+  },
+  {
+   "mods": [
+    "discord",
+    "lautstaerke",
+    "timer",
+    "rechner",
+    "meldungen"
+   ],
+   "name": "Minimal",
+   "text": "Discord, Timer und Rechner"
+  }
+ ],
+ "bisher": {
+  "mods": [
+   "discord",
+   "lautstaerke",
+   "radar",
+   "favoriten",
+   "favoriten-hinweise",
+   "kanal-hinweise",
+   "logbuch",
+   "gleich-zurueck",
+   "kanalwecker",
+   "personenwecker",
+   "einschlaf-waechter",
+   "spotify",
+   "spotify-studio",
+   "wellen",
+   "eigener-player",
+   "app-mixer",
+   "audiogeraet",
+   "ducking",
+   "mini-hud",
+   "dimmer",
+   "spiele",
+   "spielabend",
+   "szenen",
+   "teams",
+   "protokolle",
+   "baukasten",
+   "ausloeser",
+   "tasten",
+   "timer",
+   "pomodoro",
+   "rechner",
+   "zeit",
+   "notizen",
+   "ki",
+   "sprache",
+   "whisper",
+   "vorlesen",
+   "meldungen",
+   "sicherung",
+   "aufgaben",
+   "countdown",
+   "textbausteine",
+   "pausen",
+   "system",
+   "aufwaermen",
+   "anheften",
+   "pipette"
+  ],
+  "themes": [
+   "amoled",
+   "bernstein",
+   "smaragd",
+   "violett"
+  ]
+ }
+}

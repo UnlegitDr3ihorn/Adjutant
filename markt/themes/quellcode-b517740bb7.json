@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Quellcode",
+  "autor": "Adjutant",
+  "text": "Grüne Zeichen, die durch die Nacht regnen",
+  "farben": {
+    "hintergrund": "#020703",
+    "flaeche": "#07150a",
+    "text": "#d6ffe0",
+    "akzent": "#00e05a",
+    "zweit": "#a6f58c",
+    "gruen": "#39f58a",
+    "gold": "#ffe27a",
+    "rot": "#ff7a6e"
+  },
+  "schrift": "Consolas",
+  "ecken": 20,
+  "muster": "regen",
+  "muster_staerke": 70,
+  "kacheln": 84
+}

@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Karmesin",
+  "autor": "Adjutant",
+  "text": "Schwarz, Rot und ein Hauch Gold",
+  "farben": {
+    "hintergrund": "#0d0506",
+    "flaeche": "#1b0b0e",
+    "text": "#faeeee",
+    "akzent": "#ff4b55",
+    "zweit": "#ffb35c",
+    "gruen": "#7fdc9c",
+    "gold": "#ffcf70",
+    "rot": "#ff7a6b"
+  },
+  "schrift": "Bahnschrift",
+  "ecken": 35,
+  "muster": "streifen",
+  "muster_staerke": 50,
+  "kacheln": 90
+}

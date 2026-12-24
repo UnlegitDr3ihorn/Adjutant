@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Sakura",
+  "autor": "Adjutant",
+  "text": "Hell und zart, mit Kirschblüten",
+  "farben": {
+    "hintergrund": "#fdeef3",
+    "flaeche": "#fffafc",
+    "text": "#4a2a38",
+    "akzent": "#c2376e",
+    "zweit": "#7a5bb5",
+    "gruen": "#2f8f5f",
+    "gold": "#a56a00",
+    "rot": "#c23b3b"
+  },
+  "schrift": "Calibri",
+  "ecken": 150,
+  "muster": "blueten",
+  "muster_staerke": 70,
+  "kacheln": 88
+}

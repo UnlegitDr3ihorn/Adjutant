@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Neon",
+  "autor": "Adjutant",
+  "text": "Violette Nacht mit Pink und Cyan",
+  "farben": {
+    "hintergrund": "#0a0614",
+    "flaeche": "#150d29",
+    "text": "#f3ecff",
+    "akzent": "#ff3fd0",
+    "zweit": "#2ee6ff",
+    "gruen": "#39f5a5",
+    "gold": "#ffd24d",
+    "rot": "#ff5a7a"
+  },
+  "schrift": "Bahnschrift",
+  "ecken": 55,
+  "muster": "raster",
+  "muster_staerke": 60,
+  "kacheln": 86
+}

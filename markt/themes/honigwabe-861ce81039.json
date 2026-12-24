@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Honigwabe",
+  "autor": "Adjutant",
+  "text": "Warmes Gelb auf dunklen Waben",
+  "farben": {
+    "hintergrund": "#12100a",
+    "flaeche": "#1e1a10",
+    "text": "#fbf3dc",
+    "akzent": "#ffc72e",
+    "zweit": "#ff9248",
+    "gruen": "#a8e063",
+    "gold": "#ffe08a",
+    "rot": "#ff7d5c"
+  },
+  "schrift": "Segoe UI",
+  "ecken": 70,
+  "muster": "waben",
+  "muster_staerke": 60,
+  "kacheln": 88
+}

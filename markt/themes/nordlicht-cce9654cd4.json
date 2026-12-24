@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Nordlicht",
+  "autor": "Adjutant",
+  "text": "Grüne und violette Bänder am Winterhimmel",
+  "farben": {
+    "hintergrund": "#061019",
+    "flaeche": "#0c1c28",
+    "text": "#e8f7f5",
+    "akzent": "#5ff0c0",
+    "zweit": "#a98bff",
+    "gruen": "#7df29b",
+    "gold": "#ffd98a",
+    "rot": "#ff8a9a"
+  },
+  "schrift": "Segoe UI",
+  "ecken": 120,
+  "muster": "nordlicht",
+  "muster_staerke": 75,
+  "kacheln": 74
+}

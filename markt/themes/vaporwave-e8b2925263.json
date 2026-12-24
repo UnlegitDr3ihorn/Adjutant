@@ -1,0 +1,21 @@
+{
+  "adjutant": "theme",
+  "name": "Vaporwave",
+  "autor": "Adjutant",
+  "text": "Sonnenuntergang aus den Achtzigern",
+  "farben": {
+    "hintergrund": "#170b2e",
+    "flaeche": "#241244",
+    "text": "#fdeaff",
+    "akzent": "#ff71ce",
+    "zweit": "#05d9e8",
+    "gruen": "#05ffa1",
+    "gold": "#fffb96",
+    "rot": "#ff6e91"
+  },
+  "schrift": "Trebuchet MS",
+  "ecken": 130,
+  "muster": "horizont",
+  "muster_staerke": 80,
+  "kacheln": 84
+}
