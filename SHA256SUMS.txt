@@ -1,1 +1,1 @@
-2483bff4f4b28cd2d9195fbd9ddaa825e2537dd21939d0d93aa907136aae7ccd  Adjutant-Setup-1.1.0.exe
+4371d96c636907fd30c43993b2603d6eb999e2c044106eb73a07c11ab2cee286  Adjutant-Setup-1.2.1.exe
