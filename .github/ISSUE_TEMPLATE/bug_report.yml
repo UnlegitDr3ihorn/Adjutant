@@ -11,7 +11,7 @@ body:
     id: version
     attributes:
       label: Adjutant-Version
-      description: Welche Version nutzt du? (Siehst du unter Steuerung → Diagnose oder beim Setup-Namen.)
+      description: Welche Version nutzt du? (Steht in der Zentrale unter Einstellungen oder im Namen des Setups.)
       placeholder: "z. B. 1.0.0"
     validations:
       required: true
@@ -52,5 +52,5 @@ body:
     id: logs
     attributes:
       label: Diagnosebericht / Log-Auszug (optional)
-      description: Falls vorhanden, kopiere den Diagnosebericht (`Steuerung → Diagnose`) oder die relevanten Zeilen aus `%LOCALAPPDATA%\Adjutant\adjutant.log` (`Steuerung → Log`). Keine Geheimnisse oder privaten Namen einfügen.
+      description: Falls vorhanden, kopiere den Diagnosebericht (in der Leiste mit `diagnose kopieren`) oder die relevanten Zeilen aus `%LOCALAPPDATA%\Adjutant\adjutant.log` (`Steuerung → Log`). Keine Geheimnisse oder privaten Namen einfügen.
       render: text

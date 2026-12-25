@@ -27,6 +27,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Spotify-Studio** | Die große Musikseite mit Cover, Playlists und Warteschlange. |
 | **Wellen** | Lässt die Wellen um das Cover zur Musik tanzen. Hört dafür nur das Musikprogramm. |
 | **Eigener Player** | Spielt Musik über Soloist, ohne dass die Spotify-App offen ist. |
+| **Hörstatistik** | Deine meistgehörten Titel und Künstler, dazu wie viel du heute und in den letzten sieben Tagen gehört hast. |
 
 ## Ton & Bild
 
@@ -39,6 +40,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Bildschirm-Dimmer** | Dunkelt die anderen Bildschirme ab. |
 | **Fenster anheften** | Hält ein Fenster über allen anderen, etwa ein Video neben dem Spiel. |
 | **Farbpipette** | Nimmt eine Farbe vom Bildschirm auf und kopiert sie als HEX, RGB oder HSL. |
+| **Lautstärke-Profile** | Merkt sich, wie laut jedes Programm ist, zum Beispiel für Gaming, Videocall und Nacht, und stellt es auf Wunsch wieder so ein. |
 
 ## Spielen
 
@@ -50,6 +52,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Teams & Zufall** | Teams losen, Reihenfolge ziehen, Münze werfen und würfeln. |
 | **System-Monitor** | Zeigt Prozessor, Arbeitsspeicher, Grafikkarte und was gerade am meisten rechnet. |
 | **Aufwärmen** | Reaktionstest und Zielübung für die Minute vor der ersten Runde. |
+| **Spielzeit** | Zählt, wie lange du was spielst, und zeigt deine Woche. Die Zahlen bleiben auf deinem PC. |
 | **Ping** | Zeigt, wie schnell und stabil deine Leitung gerade ist: Router und Internet. |
 
 ## Automatik
@@ -74,8 +77,10 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Countdown** | Zählt die Tage bis Release, Urlaub oder Geburtstag und meldet sich, wenn es so weit ist. |
 | **Textbausteine** | Kurze Namen für Texte, die du oft schreibst. Setzt Uhrzeit, Kanal oder Song gleich mit ein. |
 | **Pausen-Coach** | Merkt, wie lange du ohne Pause sitzt, und erinnert ans Aufstehen. Ist erst an, wenn du eine Zeit wählst. |
+| **Kalender** | Zeigt deine nächsten Termine aus Google, Outlook und anderen Kalendern und erinnert dich rechtzeitig. |
 | **Stoppuhr** | Stoppt die Zeit, auch in Runden. Läuft weiter, wenn Adjutant zwischendurch zu ist. |
-| **Schnellsuche** | Sucht aus der Leiste direkt bei YouTube, Wikipedia, Steam, Twitch und in der Karte. |
+| **Nachricht für später** | Schreib eine Nachricht vor. Ist es so weit, liegt sie zum Einfügen bereit. Abschicken musst du sie selbst. |
+| **Schnellsuche** | Sucht aus der Leiste direkt bei Google, YouTube, Wikipedia, Steam, Twitch und in der Karte. |
 | **Wetter** | Wetter für deinen Ort, jetzt und die nächsten Tage. Fragt dafür open-meteo.com. |
 
 ## KI & Sprache
