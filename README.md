@@ -1,12 +1,17 @@
-# JARVIS · v1.0.0
+# Adjutant · v1.1.0
 
-**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/raw/refs/tags/v1.0.0/JARVIS-Setup-1.0.0.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/archive/refs/tags/v1.0.0.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/issues/new/choose)
+**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/raw/refs/tags/v1.1.0/Adjutant-Setup-1.1.0.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/archive/refs/tags/v1.1.0.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/issues/new/choose)
 
 ## Installieren oder aktualisieren
 
-1. Beende eine laufende Version über das JARVIS-Symbol neben der Windows-Uhr. Offene Timer enden dabei.
-2. Starte **JARVIS-Setup-1.0.0.exe** mit deinem üblichen Windows-Konto. Das Setup funktioniert nach dem Herunterladen offline. Bei einem Update ist keine vorherige Deinstallation nötig.
-3. Öffne JARVIS im Startmenü. **Strg+J** öffnet die Leiste. Drücke **F2** für die Zentrale. Mit `hilfe` siehst du die Befehle.
+1. Beende eine laufende Version über ihr Symbol neben der Windows-Uhr. Offene Timer enden dabei.
+2. Starte **Adjutant-Setup-1.1.0.exe** mit deinem üblichen Windows-Konto. Bei einem Update ist keine vorherige Deinstallation nötig.
+3. Öffne Adjutant im Startmenü. **Strg+J** öffnet die Leiste, **F2** die Zentrale. Mit `hilfe` siehst du die Befehle.
+4. Hol dir deine Mods. Installiert ist erst einmal nur der Kern. Discord, Spotify, Timer, Protokolle und alles andere suchst du dir in der Zentrale im **Marketplace** aus, einzeln oder als fertige Sammlung. Themes gibt es dort auch. [Alles, was es gibt](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/tree/main/markt)
+
+**Von einer Version bis 1.0.0?** Dort war noch alles fest eingebaut. Nach dem Update steht auf der Startseite „Deine bisherigen Mods“: Ein Klick holt alles zurück. Einstellungen, Anmeldungen, Protokolle und Verlauf bleiben, wie sie sind.
+
+**Vorher JARVIS?** Bis 1.0.0 hieß das Programm JARVIS. Das Setup ersetzt es. Beim ersten Start zieht der Datenordner von `%LOCALAPPDATA%\jarvis` in den neuen um. Eigene Verknüpfungen und angeheftete Symbole legst du danach einmal neu an.
 
 Eine alte, manuell entpackte Kopie bleibt an ihrem bisherigen Ort. Nach der Umstellung nur die neue Installation verwenden.
 
@@ -14,21 +19,21 @@ Der Installer ist nicht digital signiert. Windows kann deshalb vor einem unbekan
 
 ## Eigene Daten
 
-Für die lokalen Funktionen brauchst du weder Phoenix noch BetterDiscord. Die Online-Funktionen brauchen deine eigenen Anmeldungen und die jeweilige Freigabe. Die App schützt die Anmeldedateien beim ersten Start im Windows-Profil. Der Datenordner `%LOCALAPPDATA%\jarvis` bleibt bei Updates und beim Deinstallieren erhalten. Auf einem neuen Gerät ist eine neue Anmeldung nötig.
+Für die lokalen Funktionen brauchst du weder Phoenix noch BetterDiscord. Die Online-Funktionen brauchen deine eigenen Anmeldungen und die jeweilige Freigabe. Die App schützt die Anmeldedateien beim ersten Start im Windows-Profil. Der Datenordner `%LOCALAPPDATA%\Adjutant` bleibt bei Updates und beim Deinstallieren erhalten. Auf einem neuen Gerät ist eine neue Anmeldung nötig.
 
 ## Fehler melden
 
 Probleme oder Abstürze kannst du direkt unter [Fehler melden](https://github.com/UnlegitDr3ihorn/JARVIS-Downloads/issues/new/choose) eintragen:
 
 - **Diagnosebericht:** In der Zentrale unter **Steuerung → Diagnose** oder in der Leiste mit `diagnose kopieren` (ohne Tokens, Namen oder Pfade).
-- **Laufzeit-Log:** Unter `%LOCALAPPDATA%\jarvis\jarvis.log` (bzw. **Steuerung → Log**, Tray-Menü → **Logdatei öffnen** oder `log` in der Leiste). Vor dem Einfügen bitte prüfen, dass keine privaten Angaben enthalten sind.
+- **Laufzeit-Log:** Unter `%LOCALAPPDATA%\Adjutant\adjutant.log` (bzw. **Steuerung → Log**, Tray-Menü → **Logdatei öffnen** oder `log` in der Leiste). Vor dem Einfügen bitte prüfen, dass keine privaten Angaben enthalten sind.
 
 ## Datei überprüfen
 
-SHA-256 von `JARVIS-Setup-1.0.0.exe`
+SHA-256 von `Adjutant-Setup-1.1.0.exe`
 
 ```text
-6810015be0dc5422c36299acdbc99040961015e803f6395aff9757f7d8a126be
+2483bff4f4b28cd2d9195fbd9ddaa825e2537dd21939d0d93aa907136aae7ccd
 ```
 
-Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\JARVIS-Setup-1.0.0.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
+Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\Adjutant-Setup-1.1.0.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.

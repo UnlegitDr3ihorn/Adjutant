@@ -1,5 +1,5 @@
 name: Fehler melden
-description: Einen Fehler oder ein unerwartetes Verhalten in JARVIS melden
+description: Einen Fehler oder ein unerwartetes Verhalten in Adjutant melden
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -10,7 +10,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: JARVIS-Version
+      label: Adjutant-Version
       description: Welche Version nutzt du? (Siehst du unter Steuerung → Diagnose oder beim Setup-Namen.)
       placeholder: "z. B. 1.0.0"
     validations:
@@ -52,5 +52,5 @@ body:
     id: logs
     attributes:
       label: Diagnosebericht / Log-Auszug (optional)
-      description: Falls vorhanden, kopiere den Diagnosebericht (`Steuerung → Diagnose`) oder die relevanten Zeilen aus `%LOCALAPPDATA%\jarvis\jarvis.log` (`Steuerung → Log`). Keine Geheimnisse oder privaten Namen einfügen.
+      description: Falls vorhanden, kopiere den Diagnosebericht (`Steuerung → Diagnose`) oder die relevanten Zeilen aus `%LOCALAPPDATA%\Adjutant\adjutant.log` (`Steuerung → Log`). Keine Geheimnisse oder privaten Namen einfügen.
       render: text
