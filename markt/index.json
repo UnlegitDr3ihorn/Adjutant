@@ -1144,9 +1144,9 @@
    "zeichen": "e916",
    "autor": "Adjutant",
    "schnittstelle": 1,
-   "datei": "mods/stoppuhr-5580558b0b.zip",
-   "sha256": "5580558b0bf70f73aa8dc53c96d17fa3efb854b87ccf2826f92f805f06e967e3",
-   "bytes": 204592
+   "datei": "mods/stoppuhr-cd9b643f31.zip",
+   "sha256": "cd9b643f31bfe52cc281c1a10751543693289132e439f86835cd3ce67a1cbdff",
+   "bytes": 196138
   },
   {
    "id": "mod-vorlage",
@@ -1161,9 +1161,9 @@
    "farbe": "himmel",
    "zeichen": "ea86",
    "autor": "Dein Name",
-   "datei": "mods/mod-vorlage-e9bf42ecf5.zip",
-   "sha256": "e9bf42ecf5282134825ae142f8426e64ba7d1791a5f22c73e2978796ec3c6ac6",
-   "bytes": 3505
+   "datei": "mods/mod-vorlage-94fcd20c57.zip",
+   "sha256": "94fcd20c575c0c754d9bb3f182a3793dbba987dd784a38733fbb697ec5dcec6f",
+   "bytes": 3495
   },
   {
    "id": "ping",
@@ -1177,9 +1177,9 @@
    "farbe": "rot",
    "zeichen": "e701",
    "autor": "Adjutant",
-   "datei": "mods/ping-478ed626e5.zip",
-   "sha256": "478ed626e57c730fe735e197d8b296b9c782ee06fe86d27fe18af3bdafbab40c",
-   "bytes": 1770
+   "datei": "mods/ping-a006931219.zip",
+   "sha256": "a006931219793c1e87342c98e55de3b0d19ac50db171c7c7281821c652023d16",
+   "bytes": 1763
   },
   {
    "id": "schnellsuche",
@@ -1203,9 +1203,9 @@
    "farbe": "minze",
    "zeichen": "e721",
    "autor": "Adjutant",
-   "datei": "mods/schnellsuche-a7c6e6ec6c.zip",
-   "sha256": "a7c6e6ec6cb30ed3c4fcaa113e506f3f66cc34669325770040affcc0aaa7cc59",
-   "bytes": 875
+   "datei": "mods/schnellsuche-190ef5a819.zip",
+   "sha256": "190ef5a819e7eb9fc3befa806561e182135fb1f30c5ab56a12410c1f0731b6fe",
+   "bytes": 881
   },
   {
    "id": "wetter",
@@ -1220,9 +1220,9 @@
    "farbe": "minze",
    "zeichen": "e753",
    "autor": "Adjutant",
-   "datei": "mods/wetter-fe4b02fe51.zip",
-   "sha256": "fe4b02fe51d0885ac9808a99bf91a90cf7fa8ddb80e6d8c681aca290ad3c0df3",
-   "bytes": 2621
+   "datei": "mods/wetter-c53a553952.zip",
+   "sha256": "c53a553952e053076e70620a3913292a3ae1b07e0585338a8a764e5b6156f3d7",
+   "bytes": 2603
   },
   {
    "id": "zitatebuch",
@@ -1237,9 +1237,9 @@
    "farbe": "akzent",
    "zeichen": "e8bd",
    "autor": "Adjutant",
-   "datei": "mods/zitatebuch-5418029b94.zip",
-   "sha256": "5418029b947d4eae76ce03169b08ec55af7cf41adf7d98a7d977a7bf5a962472",
-   "bytes": 1671
+   "datei": "mods/zitatebuch-42a77189b5.zip",
+   "sha256": "42a77189b569bb62c30bd37d652e0c325751c9c75ffd11399ef89d13fdc1f976",
+   "bytes": 1665
   }
  ],
  "themes": [
