@@ -30,6 +30,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Wellen** | Lässt die Wellen um das Cover zur Musik tanzen. Hört dafür nur das Musikprogramm. |
 | **Eigener Player** | Spielt Musik über Soloist, ohne dass die Spotify-App offen ist. |
 | **Hörstatistik** | Deine meistgehörten Titel und Künstler, dazu wie viel du heute und in den letzten sieben Tagen gehört hast. |
+| **Songtext** | Der Text zum Lied, das gerade läuft, Zeile für Zeile mit der Musik. Er kommt von lrclib.net. |
 
 ## Ton & Bild
 
