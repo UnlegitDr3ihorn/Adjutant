@@ -17,6 +17,8 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Kanalwecker** | Sagt Bescheid, sobald genug Leute in einem Kanal sind. |
 | **Personen-Wecker** | Sagt einmal Bescheid, sobald eine bestimmte Person da ist. |
 | **Einschlaf-Wächter** | Warnt oder legt auf, wenn du allein im Kanal zurückbleibst. |
+| **Soundboard** | Sounds aus Discord abspielen, ohne dein Spiel zu verlassen: per Klick, Taste, Stimme oder Protokoll. |
+| **Streamen** | Zeigt allen im Kanal das Fenster deines Spiels: aus der Leiste, per Taste oder von selbst beim Start. |
 | **Zitatebuch** | Hält fest, was im Call gesagt wurde, und holt es im besten Moment wieder hervor. |
 
 ## Musik
@@ -40,7 +42,8 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Bildschirm-Dimmer** | Dunkelt die anderen Bildschirme ab. |
 | **Fenster anheften** | Hält ein Fenster über allen anderen, etwa ein Video neben dem Spiel. |
 | **Farbpipette** | Nimmt eine Farbe vom Bildschirm auf und kopiert sie als HEX, RGB oder HSL. |
-| **Lautstärke-Profile** | Merkt sich, wie laut jedes Programm ist, zum Beispiel für Gaming, Videocall und Nacht, und stellt es auf Wunsch wieder so ein. |
+| **Lautstärke-Profile** | Merkt sich, wie laut jedes Programm ist, etwa zum Zocken oder nachts, und stellt es wieder so ein. |
+| **Mikro-Test** | Fünf Sekunden sprechen, dich selbst hören und erfahren, ob du zu leise bist, übersteuerst oder ob es rauscht. |
 
 ## Spielen
 
@@ -53,6 +56,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **System-Monitor** | Zeigt Prozessor, Arbeitsspeicher, Grafikkarte und was gerade am meisten rechnet. |
 | **Aufwärmen** | Reaktionstest und Zielübung für die Minute vor der ersten Runde. |
 | **Spielzeit** | Zählt, wie lange du was spielst, und zeigt deine Woche. Die Zahlen bleiben auf deinem PC. |
+| **Wochenkarte** | Deine Woche als Bild für Discord: gespielt, gehört, geredet. Ohne Namen von Kanälen und Freunden. |
 | **Ping** | Zeigt, wie schnell und stabil deine Leitung gerade ist: Router und Internet. |
 
 ## Automatik
@@ -77,7 +81,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Countdown** | Zählt die Tage bis Release, Urlaub oder Geburtstag und meldet sich, wenn es so weit ist. |
 | **Textbausteine** | Kurze Namen für Texte, die du oft schreibst. Setzt Uhrzeit, Kanal oder Song gleich mit ein. |
 | **Pausen-Coach** | Merkt, wie lange du ohne Pause sitzt, und erinnert ans Aufstehen. Ist erst an, wenn du eine Zeit wählst. |
-| **Kalender** | Zeigt deine nächsten Termine aus Google, Outlook und anderen Kalendern und erinnert dich rechtzeitig. |
+| **Kalender** | Zeigt deine nächsten Termine aus Google, Outlook und anderen Kalendern und erinnert dich. |
 | **Stoppuhr** | Stoppt die Zeit, auch in Runden. Läuft weiter, wenn Adjutant zwischendurch zu ist. |
 | **Nachricht für später** | Schreib eine Nachricht vor. Ist es so weit, liegt sie zum Einfügen bereit. Abschicken musst du sie selbst. |
 | **Schnellsuche** | Sucht aus der Leiste direkt bei Google, YouTube, Wikipedia, Steam, Twitch und in der Karte. |
@@ -87,7 +91,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 
 | Mod | Was er kann |
 |---|---|
-| **KI-Fragen** | Beantwortet Fragen über Claude, ChatGPT, Gemini, Ollama oder Wikipedia. |
+| **KI-Fragen** | Beantwortet Fragen und bedient Adjutant, mit Claude, ChatGPT oder Gemini. Wikipedia geht ohne Konto. |
 | **Sprachsteuerung** | Hört nach einem Tastendruck einen Satz und führt ihn aus. |
 | **Whisper** | Genauere Spracherkennung, die ganz auf deinem PC läuft. |
 | **Vorlesen** | Liest Meldungen und Antworten laut vor. |

@@ -1,13 +1,16 @@
-# Adjutant · v1.3.0
+# Adjutant · v1.4.2
 
-**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/Adjutant/raw/refs/tags/v1.3.0/Adjutant-Setup-1.3.0.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/Adjutant/archive/refs/tags/v1.3.0.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/Adjutant/issues/new/choose)
+**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/Adjutant/raw/refs/tags/v1.4.2/Adjutant-Setup-1.4.2.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/Adjutant/archive/refs/tags/v1.4.2.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/Adjutant/issues/new/choose)
 
 ## Installieren oder aktualisieren
 
-1. Beende eine laufende Version über ihr Symbol neben der Windows-Uhr. Offene Timer enden dabei.
-2. Starte **Adjutant-Setup-1.3.0.exe** mit deinem üblichen Windows-Konto. Bei einem Update ist keine vorherige Deinstallation nötig.
-3. Öffne Adjutant im Startmenü. **Strg+J** öffnet die Leiste, **F2** die Zentrale. Mit `hilfe` siehst du die Befehle.
+1. Starte **Adjutant-Setup-1.4.2.exe** mit deinem üblichen Windows-Konto. Bei einem Update ist keine vorherige Deinstallation nötig.
+2. Läuft Adjutant noch, fragt das Setup und beendet es für dich. Laufende Timer gehen danach weiter.
+3. Öffne Adjutant im Startmenü. **Strg+J** öffnet die Leiste, **F2** die Zentrale. Mit `hilfe` siehst du die Befehle, `handbuch` erklärt sie mit Beispielen zum Anklicken.
 4. Hol dir deine Mods. Installiert ist erst einmal nur der Kern. Discord, Spotify, Timer, Protokolle und alles andere suchst du dir in der Zentrale im **Marketplace** aus, einzeln oder als fertige Sammlung. Themes gibt es dort auch. [Alles, was es gibt](https://github.com/UnlegitDr3ihorn/Adjutant/tree/main/markt)
+5. Verbinde Discord und Spotify. Beide geben jedem kostenlos eine eigene ID. Tippe `discord` oder `spotify` in die Leiste: Adjutant zeigt Schritt für Schritt, wie du sie bekommst, in etwa zwei Minuten. Für Discord muss die Desktop-App laufen, für Spotify brauchst du Premium.
+
+**Die nächste Version** holst du dann mit `update` in der Leiste. Adjutant lädt sie nach einem Klick, prüft sie und startet neu.
 
 **Von einer Version bis 1.0.0?** Dort war noch alles fest eingebaut. Nach dem Update steht auf der Startseite „Deine bisherigen Mods“: Ein Klick holt alles zurück. Einstellungen, Anmeldungen, Protokolle und Verlauf bleiben, wie sie sind.
 
@@ -19,7 +22,7 @@ Der Installer ist nicht digital signiert. Windows kann deshalb vor einem unbekan
 
 ## Eigene Daten
 
-Für die lokalen Funktionen brauchst du weder Phoenix noch BetterDiscord. Die Online-Funktionen brauchen deine eigenen Anmeldungen und die jeweilige Freigabe. Die App schützt die Anmeldedateien beim ersten Start im Windows-Profil. Der Datenordner `%LOCALAPPDATA%\Adjutant` bleibt bei Updates und beim Deinstallieren erhalten. Auf einem neuen Gerät ist eine neue Anmeldung nötig.
+Für die lokalen Funktionen brauchst du keine Anmeldung und nirgends BetterDiscord. Nach deinem Passwort oder einem „Client Secret“ fragt Adjutant nie. Die App schützt die Anmeldedateien beim ersten Start im Windows-Profil. Der Datenordner `%LOCALAPPDATA%\Adjutant` bleibt bei Updates und beim Deinstallieren erhalten. Auf einem neuen Gerät ist eine neue Anmeldung nötig.
 
 ## Fehler melden
 
@@ -30,10 +33,10 @@ Probleme oder Abstürze kannst du direkt unter [Fehler melden](https://github.co
 
 ## Datei überprüfen
 
-SHA-256 von `Adjutant-Setup-1.3.0.exe`
+SHA-256 von `Adjutant-Setup-1.4.2.exe`
 
 ```text
-195436f70ca503380c5e64129dfa48b3b9645a71523fa45b2fdf493d1c625b2e
+59125b39ba8ea8faf3aaec9f4f35cf0f57b4f2b4e4b0bc0b91607e44b57208e5
 ```
 
-Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\Adjutant-Setup-1.3.0.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
+Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\Adjutant-Setup-1.4.2.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
