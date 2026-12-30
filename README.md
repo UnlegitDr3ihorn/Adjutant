@@ -1,10 +1,10 @@
-# Adjutant · v1.4.3
+# Adjutant · v1.5.1
 
-**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/Adjutant/raw/refs/tags/v1.4.3/Adjutant-Setup-1.4.3.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/Adjutant/archive/refs/tags/v1.4.3.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/Adjutant/issues/new/choose)
+**Windows 10 und 11 · x64** · [Setup herunterladen](https://github.com/UnlegitDr3ihorn/Adjutant/raw/refs/tags/v1.5.1/Adjutant-Setup-1.5.1.exe) · [Als ZIP laden](https://github.com/UnlegitDr3ihorn/Adjutant/archive/refs/tags/v1.5.1.zip) · [Fehler melden](https://github.com/UnlegitDr3ihorn/Adjutant/issues/new/choose)
 
 ## Installieren oder aktualisieren
 
-1. Starte **Adjutant-Setup-1.4.3.exe** mit deinem üblichen Windows-Konto. Bei einem Update ist keine vorherige Deinstallation nötig.
+1. Starte **Adjutant-Setup-1.5.1.exe** mit deinem üblichen Windows-Konto. Bei einem Update ist keine vorherige Deinstallation nötig.
 2. Läuft Adjutant noch, fragt das Setup und beendet es für dich. Laufende Timer gehen danach weiter.
 3. Öffne Adjutant im Startmenü. **Strg+J** öffnet die Leiste, **F2** die Zentrale. Mit `hilfe` siehst du die Befehle, `handbuch` erklärt sie mit Beispielen zum Anklicken.
 4. Hol dir deine Mods. Installiert ist erst einmal nur der Kern. Discord, Spotify, Timer, Protokolle und alles andere suchst du dir in der Zentrale im **Marketplace** aus, einzeln oder als fertige Sammlung. Themes gibt es dort auch. [Alles, was es gibt](https://github.com/UnlegitDr3ihorn/Adjutant/tree/main/markt)
@@ -33,10 +33,10 @@ Probleme oder Abstürze kannst du direkt unter [Fehler melden](https://github.co
 
 ## Datei überprüfen
 
-SHA-256 von `Adjutant-Setup-1.4.3.exe`
+SHA-256 von `Adjutant-Setup-1.5.1.exe`
 
 ```text
-a8ee676da2149bd65292fbb2b03b2eac91a99a643202f436306deaa1bdc5af56
+4138810f9d9f3cc6e1599cb1046368dca04c5b47853f0e61cfbbd4653b4a6ec6
 ```
 
-Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\Adjutant-Setup-1.4.3.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.
+Für den Vergleich in PowerShell im Downloadordner `Get-FileHash .\Adjutant-Setup-1.5.1.exe` ausführen. Die Prüfsumme erkennt eine veränderte Datei beim Vergleich. Sie ersetzt keine Signatur.

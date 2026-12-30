@@ -29,8 +29,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **Spotify-Studio** | Die große Musikseite mit Cover, Playlists und Warteschlange. |
 | **Wellen** | Lässt die Wellen um das Cover zur Musik tanzen. Hört dafür nur das Musikprogramm. |
 | **Eigener Player** | Spielt Musik über Soloist, ohne dass die Spotify-App offen ist. |
-| **Hörstatistik** | Deine meistgehörten Titel und Künstler, dazu wie viel du heute und in den letzten sieben Tagen gehört hast. |
-| **Songtext** | Der Text zum Lied, das gerade läuft, Zeile für Zeile mit der Musik. Er kommt von lrclib.net. |
+| **Hörstatistik** | Deine meistgehörten Titel und Künstler laut Spotify, dazu was zuletzt lief. |
 
 ## Ton & Bild
 
@@ -57,7 +56,7 @@ Holen lässt sich das alles in der App: **Zentrale → Marketplace**, oder `mark
 | **System-Monitor** | Zeigt Prozessor, Arbeitsspeicher, Grafikkarte und was gerade am meisten rechnet. |
 | **Aufwärmen** | Reaktionstest und Zielübung für die Minute vor der ersten Runde. |
 | **Spielzeit** | Zählt, wie lange du was spielst, und zeigt deine Woche. Die Zahlen bleiben auf deinem PC. |
-| **Wochenkarte** | Deine Woche als Bild für Discord: gespielt, gehört, geredet. Ohne Namen von Kanälen und Freunden. |
+| **Wochenkarte** | Deine Woche als Bild für Discord: gespielt und geredet. Ohne Namen von Kanälen und Freunden. |
 | **Ping** | Zeigt, wie schnell und stabil deine Leitung gerade ist: Router und Internet. |
 
 ## Automatik
