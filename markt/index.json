@@ -3,7 +3,7 @@
  "mods": [
   {
    "id": "discord",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "discord"
    ],
@@ -15,14 +15,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/discord-4107cb8f32.zip",
-   "sha256": "4107cb8f3203d9a8c9e93aad28438ecc7f251b0f11d550cd99d9a1b0e68f91fd",
-   "bytes": 1001403
+   "stand": "1870e7832578eb",
+   "datei": "mods/discord-8ed9a85a35.zip",
+   "sha256": "8ed9a85a35e70910a98a5c4d4fe11a7477cff86966496cac1238f7c027e6f529",
+   "bytes": 1010423
   },
   {
    "id": "lautstaerke",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "lautstärke",
     "lautstaerke",
@@ -39,14 +39,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/lautstaerke-744306dfea.zip",
-   "sha256": "744306dfea7c1cd9b8960947ee11feb2d7b78ef535023e88cf99411a70a1bc69",
-   "bytes": 939958
+   "stand": "1870e7832578eb",
+   "datei": "mods/lautstaerke-407130c81e.zip",
+   "sha256": "407130c81e0b981878e853ae1c887d682eb76c8d8e5b13581c2d18912bd44cb4",
+   "bytes": 951879
   },
   {
    "id": "radar",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [],
    "name": "Radar",
    "text": "Zeigt, in welchem Kanal gerade wer ist. Ohne Radar findest du Kanäle weiter über ihren Namen.",
@@ -62,14 +62,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/radar-8c2d901539.zip",
-   "sha256": "8c2d9015391ab4b4e55bc58d1b69e7c7cf35824123eaf8b82c16dd8a288287eb",
-   "bytes": 939510
+   "stand": "1870e7832578eb",
+   "datei": "mods/radar-bc52ddbda0.zip",
+   "sha256": "bc52ddbda023fc352d87f56c327f868ac6b5890f1a11f23e8f812e4cfa4af57a",
+   "bytes": 951471
   },
   {
    "id": "favoriten",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "favoriten",
     "favorit",
@@ -86,14 +86,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/favoriten-5160f249bc.zip",
-   "sha256": "5160f249bc18a68534358f6dc514bb5a76955f18cdc0b3b689b0eac5a47dc946",
-   "bytes": 941873
+   "stand": "1870e7832578eb",
+   "datei": "mods/favoriten-32bd3d716b.zip",
+   "sha256": "32bd3d716b9713e63c3e81d9a713d9f7a95351cebb06b64f95cbfda0278aaf42",
+   "bytes": 953176
   },
   {
    "id": "favoriten-hinweise",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [],
    "name": "Favoriten-Hinweise",
    "text": "Meldet, wenn jemand in einen deiner Lieblingskanäle kommt.",
@@ -109,14 +109,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/favoriten-hinweise-72dd19331c.zip",
-   "sha256": "72dd19331cb7488f23483608daaa906f7d0f85a370d74321f13b8734fe312fc2",
-   "bytes": 940105
+   "stand": "1870e7832578eb",
+   "datei": "mods/favoriten-hinweise-db0dda409f.zip",
+   "sha256": "db0dda409fdc492e02c3730361ef7bbb7a95238e993d479ee003b73a3bf89f32",
+   "bytes": 952003
   },
   {
    "id": "kanal-hinweise",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [],
    "name": "Kommen & Gehen",
    "text": "Meldet, wer deinem Kanal beitritt oder ihn verlässt.",
@@ -132,14 +132,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/kanal-hinweise-a85b9822fe.zip",
-   "sha256": "a85b9822fe167b781045b6bbd05570a132c102d820f7dc517ad80269fea5921d",
-   "bytes": 940022
+   "stand": "1870e7832578eb",
+   "datei": "mods/kanal-hinweise-890ff1ed7f.zip",
+   "sha256": "890ff1ed7f425db19fbaa1d7172018f5120f6d1eb0ca9f1587b609f3ffa8a3a1",
+   "bytes": 952036
   },
   {
    "id": "logbuch",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "logbuch",
     "anrufe",
@@ -161,14 +161,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/logbuch-b0f3fa30b2.zip",
-   "sha256": "b0f3fa30b29a7015d5eb19d075c4216d8ae2ba48f7a78c3ac5ddc2f6106bae60",
-   "bytes": 940663
+   "stand": "1870e7832578eb",
+   "datei": "mods/logbuch-577bb800c5.zip",
+   "sha256": "577bb800c5fdf7136f357348bd50a4d0dd30ba5641e3b7824bfb179b4da6e7ee",
+   "bytes": 952578
   },
   {
    "id": "gleich-zurueck",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "brb",
     "da"
@@ -187,14 +187,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/gleich-zurueck-9f8213115f.zip",
-   "sha256": "9f8213115f66438821acfd3ecaf1bae4f35a22eb591b0799e3532c61cea85989",
-   "bytes": 939884
+   "stand": "1870e7832578eb",
+   "datei": "mods/gleich-zurueck-dcd3082b7b.zip",
+   "sha256": "dcd3082b7ba7f67aa130bcd45eb0265cc1392a537814da1fa2e7fea7d92af504",
+   "bytes": 951863
   },
   {
    "id": "kanalwecker",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "bescheid",
     "kanalwecker"
@@ -213,14 +213,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/kanalwecker-01ca39c075.zip",
-   "sha256": "01ca39c07556335608ef8fb4ec39380984c9a1052e21f31a88d4ad0b3a69171a",
-   "bytes": 940108
+   "stand": "1870e7832578eb",
+   "datei": "mods/kanalwecker-ad4d52524e.zip",
+   "sha256": "ad4d52524e039d2a96addefd4b5663771d7ce330613f3d5740c22083c7c032e5",
+   "bytes": 952119
   },
   {
    "id": "personenwecker",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "warte",
     "person"
@@ -241,14 +241,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/personenwecker-e89446f7ce.zip",
-   "sha256": "e89446f7ce39a60500d792aef828cd7cf8a80de851dd958987f4fd2776e6d09f",
-   "bytes": 940181
+   "stand": "1870e7832578eb",
+   "datei": "mods/personenwecker-bb4adb5b1e.zip",
+   "sha256": "bb4adb5b1ee8c9b05c50c8db55d4f8b519e2c95e0337fe79fa53ec2315844e68",
+   "bytes": 952126
   },
   {
    "id": "einschlaf-waechter",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "allein",
     "einschlaf",
@@ -269,14 +269,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/einschlaf-waechter-c0a0051ca3.zip",
-   "sha256": "c0a0051ca344241ed0ad52fde1ff4ecd73bf8bb666f9350e7ca2493fefc2a3ed",
-   "bytes": 941728
+   "stand": "1870e7832578eb",
+   "datei": "mods/einschlaf-waechter-a5284b4e8c.zip",
+   "sha256": "a5284b4e8c84ae641ce153a6e5c9784f90626a6a1e6aabaf70e1bd01047df0f6",
+   "bytes": 953120
   },
   {
    "id": "spotify",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "spotify",
     "play",
@@ -308,14 +308,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/spotify-1d2b29e4c2.zip",
-   "sha256": "1d2b29e4c235338d134f93f829b59cd718869b1614f44884e42ff36347c30b91",
-   "bytes": 1022929
+   "stand": "1870e7832578eb",
+   "datei": "mods/spotify-16aff5eaa0.zip",
+   "sha256": "16aff5eaa08b71b21185154b0c3a02dd1f8838e6877634c662ee4428219fb500",
+   "bytes": 1036815
   },
   {
    "id": "spotify-studio",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "musikdeck",
     "playlists",
@@ -338,14 +338,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/spotify-studio-f803ca0c1f.zip",
-   "sha256": "f803ca0c1ffbac743465d306ebfe8539995ca0479678031e50ffe699d3819449",
-   "bytes": 940117
+   "stand": "1870e7832578eb",
+   "datei": "mods/spotify-studio-6a6c395a67.zip",
+   "sha256": "6a6c395a670bc01549859fd789773bd2f65fb866bcce090fc4039e26ed436529",
+   "bytes": 952148
   },
   {
    "id": "wellen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [],
    "name": "Wellen",
    "text": "Lässt die Wellen um das Cover zur Musik tanzen. Hört dafür nur das Musikprogramm.",
@@ -358,14 +358,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/wellen-aeb2912d10.zip",
-   "sha256": "aeb2912d105097b97a321e7a958e1cb557720c777bc5a11d9e799ad0e229b92e",
-   "bytes": 939673
+   "stand": "1870e7832578eb",
+   "datei": "mods/wellen-74ec37269e.zip",
+   "sha256": "74ec37269e177b9b575bcfaefd1356a6150e82a2e06fc16d2a164ee2b1658b90",
+   "bytes": 951708
   },
   {
    "id": "eigener-player",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "player",
     "musikplayer",
@@ -383,14 +383,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/eigener-player-f8e8dc1b47.zip",
-   "sha256": "f8e8dc1b476902a8dc22041033c29f5c7cded35532c994d7ff3d16ad9e1fff17",
-   "bytes": 942700
+   "stand": "1870e7832578eb",
+   "datei": "mods/eigener-player-1c1775cbbc.zip",
+   "sha256": "1c1775cbbc5f5a4a463474a5722f7c28d8f5eae24896f01f08003ba60ff8e181",
+   "bytes": 953726
   },
   {
    "id": "app-mixer",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "app",
     "mixer"
@@ -403,14 +403,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/app-mixer-d949124057.zip",
-   "sha256": "d9491240577cd149b4642821550f4143d9a37bc366e83f4bfc9e81e783c9b85b",
-   "bytes": 942558
+   "stand": "1870e7832578eb",
+   "datei": "mods/app-mixer-d6e0d3addf.zip",
+   "sha256": "d6e0d3addfcefaf9a50112e75b28fad6e41fa4e8dbbc35c477399f077a8ac56d",
+   "bytes": 953591
   },
   {
    "id": "audiogeraet",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "audio",
     "ausgabe"
@@ -423,14 +423,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/audiogeraet-b850285db4.zip",
-   "sha256": "b850285db4a29f85863ab43c42e86ce2805d8add4fce48272867058c8f2dfe5d",
-   "bytes": 940280
+   "stand": "1870e7832578eb",
+   "datei": "mods/audiogeraet-9da3b72628.zip",
+   "sha256": "9da3b72628a5b2e9b251b253cc7198c86daad380f2b5af27cfc4cbde3115cda0",
+   "bytes": 952197
   },
   {
    "id": "ducking",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "ducking",
     "autoducking"
@@ -446,14 +446,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/ducking-aefd55ba22.zip",
-   "sha256": "aefd55ba221ad7a31580cd620034dde0b023d98172700cf3f9b92a764a70d61c",
-   "bytes": 943773
+   "stand": "1870e7832578eb",
+   "datei": "mods/ducking-7fd2c1bc07.zip",
+   "sha256": "7fd2c1bc0797e1ee7dc8cb93c95b10f22b97225b07f10f6964bad40dee419098",
+   "bytes": 954551
   },
   {
    "id": "mini-hud",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "hud",
     "overlay"
@@ -471,14 +471,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/mini-hud-00e9364668.zip",
-   "sha256": "00e9364668e594ab5aef24d1e50515fd43556abec0aecf24bd09d4fbdfcd15e7",
-   "bytes": 946745
+   "stand": "1870e7832578eb",
+   "datei": "mods/mini-hud-cd4de22ed9.zip",
+   "sha256": "cd4de22ed9a2a11d2c5157220095fd4b2b4f2d9c236939aa5a1d92a20eeed308",
+   "bytes": 956595
   },
   {
    "id": "dimmer",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "dimmen",
     "dimmer",
@@ -492,14 +492,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/dimmer-39459db05b.zip",
-   "sha256": "39459db05b8c1adb0f0e0a7d68f6e183ced75e4d1b8a2f0524a0e2c18c9efd88",
-   "bytes": 939710
+   "stand": "1870e7832578eb",
+   "datei": "mods/dimmer-8256e3dd3b.zip",
+   "sha256": "8256e3dd3b346a12e6fbcded8db9a069ab641a9d2d2dcdcc265aba8abf15f222",
+   "bytes": 951492
   },
   {
    "id": "spiele",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "spiele",
     "spiel",
@@ -521,14 +521,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/spiele-4ab67e5c0f.zip",
-   "sha256": "4ab67e5c0f38f41a2ffc7737b7672724eb6b7194912c441cab24aab62f91fcdd",
-   "bytes": 970608
+   "stand": "1870e7832578eb",
+   "datei": "mods/spiele-9f1aa5dda3.zip",
+   "sha256": "9f1aa5dda316938a205297582f6dc77f079d1c0191d59f2c1b7962d9e9ca36d6",
+   "bytes": 982114
   },
   {
    "id": "spielabend",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "spielabend",
     "spieleabend"
@@ -544,14 +544,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/spielabend-08f90f788a.zip",
-   "sha256": "08f90f788a3635d7d60ffe64198cc096855d4f5ed319c6fca5157ae2e8f6884f",
-   "bytes": 939828
+   "stand": "1870e7832578eb",
+   "datei": "mods/spielabend-dce4d4c250.zip",
+   "sha256": "dce4d4c250ea9b6bc7cdd84307aa31deec4f1fef1c95cd9f3a742fc67d35639b",
+   "bytes": 951711
   },
   {
    "id": "szenen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "szene",
     "szenen",
@@ -574,14 +574,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/szenen-3301b9c5db.zip",
-   "sha256": "3301b9c5dbbf744182a470dfda5d0c9ccb283e41f23633a36685d9f7a60d8aa8",
-   "bytes": 951243
+   "stand": "1870e7832578eb",
+   "datei": "mods/szenen-e9b4bb7701.zip",
+   "sha256": "e9b4bb7701306233ed935170d85b9eb4bb937afde8b1e21a55cfe10f045387ec",
+   "bytes": 959918
   },
   {
    "id": "teams",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "teams",
     "wer",
@@ -602,14 +602,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/teams-01f175c6a1.zip",
-   "sha256": "01f175c6a1e0a061f98f5166d32bbbdf6d62135c369b19e7fdec7921d09f907a",
-   "bytes": 943724
+   "stand": "1870e7832578eb",
+   "datei": "mods/teams-eb6b9dece3.zip",
+   "sha256": "eb6b9dece388de054b0bc9187e9bcef06d35febb5a26c1014da98681d6c32440",
+   "bytes": 954482
   },
   {
    "id": "protokolle",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "protokoll",
     "protokolle"
@@ -622,14 +622,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/protokolle-856a1c8769.zip",
-   "sha256": "856a1c8769f1eb08accf5940b0aa24b62a88c81ef0a2cb02584af576913616ee",
-   "bytes": 952974
+   "stand": "1870e7832578eb",
+   "datei": "mods/protokolle-970ec4abab.zip",
+   "sha256": "970ec4ababb768d476a7a45b26f62f1ad3f42bc63089391d24e61b2f325b2353",
+   "bytes": 962062
   },
   {
    "id": "baukasten",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "baukasten",
     "bausteine"
@@ -648,14 +648,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/baukasten-dbaa970880.zip",
-   "sha256": "dbaa970880b843d1d2a07fd3f6a0daa014fc9af5af2cf2850248c4661268da2b",
-   "bytes": 961449
+   "stand": "1870e7832578eb",
+   "datei": "mods/baukasten-ef7d1c15ea.zip",
+   "sha256": "ef7d1c15ea8989a36ed458387309bcb1211d81b4297e8e6adbdf0ae30d3e7fc4",
+   "bytes": 972387
   },
   {
    "id": "ausloeser",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "auslöser",
     "ausloeser",
@@ -676,14 +676,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/ausloeser-226d09f7e5.zip",
-   "sha256": "226d09f7e5607c9b556e09fc8f5e7e8b09e51bb7a15b6a681430085e66ff92de",
-   "bytes": 954332
+   "stand": "1870e7832578eb",
+   "datei": "mods/ausloeser-f2857417a4.zip",
+   "sha256": "f2857417a42f49f2696e501db24335c3900f5cb2553011d51658c7b4825ecdf6",
+   "bytes": 963536
   },
   {
    "id": "tasten",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "taste",
     "tasten",
@@ -702,14 +702,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/tasten-4bc402229e.zip",
-   "sha256": "4bc402229e10f63adfef213a1a679f922f6ab0a2fa0a46a238dbedafb1834140",
-   "bytes": 951063
+   "stand": "1870e7832578eb",
+   "datei": "mods/tasten-1e4a26444e.zip",
+   "sha256": "1e4a26444edac974b308d6318cefd9cdfcbf2cb63c03738f998e53fdcb14f0a4",
+   "bytes": 959491
   },
   {
    "id": "timer",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "timer",
     "wecker",
@@ -726,14 +726,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/timer-974ab85121.zip",
-   "sha256": "974ab85121ab357bbb38be3ec8d427b37005bbed63cffbefbca872b9f3af2bb2",
-   "bytes": 942046
+   "stand": "1870e7832578eb",
+   "datei": "mods/timer-a2d9ee9481.zip",
+   "sha256": "a2d9ee948188acd7fee0ae13b79cffba8158aaf7df8058eefccac14dc52e06ad",
+   "bytes": 953217
   },
   {
    "id": "pomodoro",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "pomodoro",
     "pomo"
@@ -749,14 +749,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/pomodoro-a42179936c.zip",
-   "sha256": "a42179936c37b095596e5a40f65dac13ce9280edcd668f8743d7eca19e42d46b",
-   "bytes": 939840
+   "stand": "1870e7832578eb",
+   "datei": "mods/pomodoro-e7b6c8b2b9.zip",
+   "sha256": "e7b6c8b2b94a9656ad54df642b5e75f3b7fb6e49a54afbd2526e047ab91e2581",
+   "bytes": 951643
   },
   {
    "id": "rechner",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [],
    "name": "Rechner & Umrechner",
    "text": "Rechnet und wandelt Einheiten um, während du tippst.",
@@ -766,14 +766,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/rechner-f879c69fcb.zip",
-   "sha256": "f879c69fcb19fbc155d331437fea57d44723ed15197eba2de5c7f1d6fea73406",
-   "bytes": 939571
+   "stand": "1870e7832578eb",
+   "datei": "mods/rechner-278f47dac0.zip",
+   "sha256": "278f47dac09b18acb34dae8f6d843d0aa727636fca543e4e8b938f55be933305",
+   "bytes": 951308
   },
   {
    "id": "zeit",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "zeit"
    ],
@@ -785,14 +785,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/zeit-eaa47b10c6.zip",
-   "sha256": "eaa47b10c64e214aee7e5fb8adc26483d3b4a0e9d506fefa8ce559e3b00024e6",
-   "bytes": 939598
+   "stand": "1870e7832578eb",
+   "datei": "mods/zeit-1b9206b938.zip",
+   "sha256": "1b9206b938b53b428db6e04ae51955322c34a6f4c187cc0d4c62672be0d733dd",
+   "bytes": 951315
   },
   {
    "id": "notizen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "notiz",
     "notizen",
@@ -808,14 +808,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/notizen-6f80bb462f.zip",
-   "sha256": "6f80bb462fda890bf9f7161da972de461741ff42d95838364fe12a7867115a4a",
-   "bytes": 941145
+   "stand": "1870e7832578eb",
+   "datei": "mods/notizen-71825784f8.zip",
+   "sha256": "71825784f8b5958aba1d595cb430acb695f2bd69c951a6511ba9bfed345f6e63",
+   "bytes": 952795
   },
   {
    "id": "ki",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "frag",
     "frage",
@@ -835,14 +835,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/ki-dc03ec9e42.zip",
-   "sha256": "dc03ec9e424201539e4e55dfa969c4c02eb03e89f6efebbe7154a8ab615bc2a6",
-   "bytes": 992256
+   "stand": "1870e7832578eb",
+   "datei": "mods/ki-152f866724.zip",
+   "sha256": "152f866724a7e24d65a5b583dab013658799773ff9308ee9df663a70b3c29700",
+   "bytes": 1003107
   },
   {
    "id": "sprache",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "sätze",
     "saetze",
@@ -856,14 +856,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/sprache-c5b6972630.zip",
-   "sha256": "c5b6972630814896b8884d05dca8ab9ac87c2572a3b5c85ca5040386e4374965",
-   "bytes": 979902
+   "stand": "1870e7832578eb",
+   "datei": "mods/sprache-038388f3d9.zip",
+   "sha256": "038388f3d9997fced1e4b96e4dfe6eb4529c5ede064ba45f193c76c0edb3274e",
+   "bytes": 988575
   },
   {
    "id": "whisper",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "whisper"
    ],
@@ -881,14 +881,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/whisper-d6a5559105.zip",
-   "sha256": "d6a5559105a5281497bc1c77a089d65983adbe557307e30382031d18d0e0eac7",
-   "bytes": 982852
+   "stand": "1870e7832578eb",
+   "datei": "mods/whisper-d2178da5e3.zip",
+   "sha256": "d2178da5e3b8a5c3b877909e251f0b296b983bcd6add24abe72d19c513a89237",
+   "bytes": 995019
   },
   {
    "id": "vorlesen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [],
    "name": "Vorlesen",
    "text": "Liest Meldungen und Antworten laut vor.",
@@ -898,14 +898,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/vorlesen-9689606c3c.zip",
-   "sha256": "9689606c3c3c9739a6e12c1651639e5e522c7e455bba7f6ff489d766ca836c76",
-   "bytes": 940188
+   "stand": "1870e7832578eb",
+   "datei": "mods/vorlesen-6ec4c5890b.zip",
+   "sha256": "6ec4c5890b3b611e93a991c56cd0a4d8602d7b721dd500a4418238808c2b4c95",
+   "bytes": 951898
   },
   {
    "id": "meldungen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "meldung",
     "meldungsdauer",
@@ -919,14 +919,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/meldungen-538283efd9.zip",
-   "sha256": "538283efd99d64ced1e17e2ada9470b5c3be3bfe6277985d6d613b1dc5944934",
-   "bytes": 945837
+   "stand": "1870e7832578eb",
+   "datei": "mods/meldungen-b8251ba3da.zip",
+   "sha256": "b8251ba3da670237fa13a1ffadb098248f063210c5973118006c010c4a0db1a6",
+   "bytes": 955921
   },
   {
    "id": "sicherung",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "backup",
     "sicherung"
@@ -939,14 +939,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/sicherung-0bcafb32d9.zip",
-   "sha256": "0bcafb32d9f5dacc5127d1f3cea69aa5b4f03dff19ed5fe7edb895c372a060aa",
-   "bytes": 967854
+   "stand": "1870e7832578eb",
+   "datei": "mods/sicherung-a2f6422d72.zip",
+   "sha256": "a2f6422d720e82b0e3b7faea286f6d8c8e0ebd2d329eee4db006bce04e411225",
+   "bytes": 979059
   },
   {
    "id": "aufgaben",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "todo",
     "aufgabe",
@@ -960,14 +960,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/aufgaben-3751ad3bc4.zip",
-   "sha256": "3751ad3bc41ec6ff3ba768c41fc5ed259eda2acb106749e474f564b8fdf0faae",
-   "bytes": 950910
+   "stand": "1870e7832578eb",
+   "datei": "mods/aufgaben-3cb75c90ba.zip",
+   "sha256": "3cb75c90ba6d3f1b053f7e62a6d430ed6afdea294e6d827aa8b4aa38f58557d7",
+   "bytes": 959502
   },
   {
    "id": "countdown",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "countdown",
     "countdowns"
@@ -983,14 +983,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/countdown-c4939090ee.zip",
-   "sha256": "c4939090ee2d0a2d269a5f87df9d0ad00f62cdd1bb829ac70648cee363c12f01",
-   "bytes": 948601
+   "stand": "1870e7832578eb",
+   "datei": "mods/countdown-743e757966.zip",
+   "sha256": "743e7579668cc3f918dff7d3a26d3237db4aa77a152700824f5febb0372ae514",
+   "bytes": 957851
   },
   {
    "id": "textbausteine",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "text",
     "texte",
@@ -1009,14 +1009,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/textbausteine-c712b6d822.zip",
-   "sha256": "c712b6d8220162987d3284add677f1e0399e0749051c38ef57e5d2c313af3b2a",
-   "bytes": 943610
+   "stand": "1870e7832578eb",
+   "datei": "mods/textbausteine-91f5faab81.zip",
+   "sha256": "91f5faab81a437324a47b48343bbb1fb4bcfff3d69c8724f05ab00a1f9311c7f",
+   "bytes": 954215
   },
   {
    "id": "pausen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "pausen",
     "pausencoach"
@@ -1032,14 +1032,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/pausen-c36866be81.zip",
-   "sha256": "c36866be813c3c171bcc434b825f3d4aaab5e2efc05d0135c389ee1576b7e357",
-   "bytes": 940810
+   "stand": "1870e7832578eb",
+   "datei": "mods/pausen-8eb98bd2e1.zip",
+   "sha256": "8eb98bd2e149787937466e46480fed5505b28096ae7e8e91416dbee564efa0f1",
+   "bytes": 952539
   },
   {
    "id": "system",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "system",
     "leistung",
@@ -1055,14 +1055,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/system-6bd2b9f20e.zip",
-   "sha256": "6bd2b9f20ed11aaaa11e554713e3e5131ef983918aa15244a2d0d9b07ba9e1e9",
-   "bytes": 939496
+   "stand": "1870e7832578eb",
+   "datei": "mods/system-8d1be17996.zip",
+   "sha256": "8d1be179960e21a11e522dd3a720b4871c04f6e96adf559e78fefe047a07c51b",
+   "bytes": 951376
   },
   {
    "id": "aufwaermen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "aufwärmen",
     "aufwaermen",
@@ -1078,14 +1078,14 @@
    "autor": "Adjutant",
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/aufwaermen-003348f81d.zip",
-   "sha256": "003348f81d6874d04278ee215f1c1b5138695c704a8cad7da99dbfc3a7031b2f",
-   "bytes": 945476
+   "stand": "1870e7832578eb",
+   "datei": "mods/aufwaermen-5f62d96daa.zip",
+   "sha256": "5f62d96daa4cb5a3561bde85e18df66c6e7c6d51326e3ee0143e746fe143e7d9",
+   "bytes": 955504
   },
   {
    "id": "anheften",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "anheften",
     "vordergrund"
@@ -1101,14 +1101,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/anheften-5b8696928c.zip",
-   "sha256": "5b8696928c6e248eee35f1a9670b04c9c529d0d937485bbecb3b7512dbe4ca86",
-   "bytes": 943222
+   "stand": "1870e7832578eb",
+   "datei": "mods/anheften-63ad985881.zip",
+   "sha256": "63ad985881de783b505704e2dd5ee4f91102158004775d1f5c3235358a31007e",
+   "bytes": 954015
   },
   {
    "id": "pipette",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "farbe",
     "pipette",
@@ -1125,14 +1125,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/pipette-d2bb7c1d1d.zip",
-   "sha256": "d2bb7c1d1d555b015968fd6eb2ca3d8dc7a4b71b84f3791ff5acae5b45a3c81a",
-   "bytes": 947601
+   "stand": "1870e7832578eb",
+   "datei": "mods/pipette-4839498931.zip",
+   "sha256": "4839498931b9ac85fce486d8e0a070cb18b361afaea5b43157499bb546264d86",
+   "bytes": 957522
   },
   {
    "id": "lautstaerke-profile",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "profil",
     "profile"
@@ -1154,14 +1154,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/lautstaerke-profile-ef0df09831.zip",
-   "sha256": "ef0df098314c44a1c79b14b3b7f832de7715389a4f9f24d0c35ccf055598603e",
-   "bytes": 937172
+   "stand": "1870e7832578eb",
+   "datei": "mods/lautstaerke-profile-7dca565385.zip",
+   "sha256": "7dca5653859114e407ffa4c4175141949265ae21ffaa860c898607d24b9ee735",
+   "bytes": 948645
   },
   {
    "id": "spielzeit",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "spielzeit",
     "spielzeiten"
@@ -1177,14 +1177,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/spielzeit-0335c02af1.zip",
-   "sha256": "0335c02af1943a69d30acaf6759cbfa6f2aa52573b8753edf5abc7c371115d17",
-   "bytes": 953315
+   "stand": "1870e7832578eb",
+   "datei": "mods/spielzeit-ea6f58237d.zip",
+   "sha256": "ea6f58237deebdff42ac101eac57bba546d784aa6c9f557f15e8a1882b77dfdc",
+   "bytes": 962357
   },
   {
    "id": "hoerstatistik",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "top",
     "gehört",
@@ -1203,14 +1203,14 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/hoerstatistik-32182d810f.zip",
-   "sha256": "32182d810f9c04c74e104c4720b78c78c76e86db6c986e020a40efdce1f396d8",
-   "bytes": 937220
+   "stand": "1870e7832578eb",
+   "datei": "mods/hoerstatistik-6a11422373.zip",
+   "sha256": "6a1142237399125724ffa4d07a5e55a942ee7c5d76b75413aff1a8c6bb6c0251",
+   "bytes": 948800
   },
   {
    "id": "mikrotest",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "mikrotest",
     "mikrofontest"
@@ -1226,15 +1226,15 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/mikrotest-00139187e2.zip",
-   "sha256": "00139187e2be131d9137a5f006410fe4a50c53876779e1dcc11eae0f31e5f544",
-   "bytes": 948548,
+   "stand": "1870e7832578eb",
+   "datei": "mods/mikrotest-214bb60459.zip",
+   "sha256": "214bb60459b38f273aa522b930ed6a5167b27eb62302ebb24f4155a81e419d2c",
+   "bytes": 957811,
    "seit": "2026-12-27"
   },
   {
    "id": "wochenkarte",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "woche",
     "wochenkarte"
@@ -1251,15 +1251,15 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/wochenkarte-3b0e241ba6.zip",
-   "sha256": "3b0e241ba6445f731d0d03d4685e7f16b17296ca26919896e365dc77643578a7",
-   "bytes": 939239,
+   "stand": "1870e7832578eb",
+   "datei": "mods/wochenkarte-6738265485.zip",
+   "sha256": "67382654851d11a16a138645e3305cf9d4c7a404eba4416666ac45fdd721de40",
+   "bytes": 950890,
    "seit": "2026-12-27"
   },
   {
    "id": "soundboard",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "sound",
     "sounds",
@@ -1281,15 +1281,15 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/soundboard-0f8e02c149.zip",
-   "sha256": "0f8e02c1493305e6c7aa12beb7d74104effb36183bc82113f4082ae924ee1e7e",
-   "bytes": 937677,
+   "stand": "1870e7832578eb",
+   "datei": "mods/soundboard-d3a7cb6a41.zip",
+   "sha256": "d3a7cb6a41f957ccd411fdcb327d26f1043cfd8408233eadfef31014ed64f16f",
+   "bytes": 949132,
    "seit": "2026-12-27"
   },
   {
    "id": "streamen",
-   "fassung": "1.5.1",
+   "fassung": "1.6.0",
    "woerter": [
     "stream",
     "streamen",
@@ -1314,10 +1314,10 @@
    ],
    "schnittstelle": 1,
    "familie": "adjutant",
-   "stand": "89b8ffa8ed739",
-   "datei": "mods/streamen-5c8c79736b.zip",
-   "sha256": "5c8c79736b5189ddc9c57bdeb10e59476d2de33ef3b7b7a53f51155d4f2c6d27",
-   "bytes": 938734,
+   "stand": "1870e7832578eb",
+   "datei": "mods/streamen-2e2424022e.zip",
+   "sha256": "2e2424022e5dd301b0bf7516412f4eb7fc1a0703923d9603b49099731fe45ce4",
+   "bytes": 950677,
    "seit": "2026-12-27"
   },
   {
@@ -1335,9 +1335,9 @@
    "zeichen": "e787",
    "autor": "Adjutant",
    "schnittstelle": 1,
-   "datei": "mods/kalender-5c342c218b.zip",
-   "sha256": "5c342c218b42a333a2126eb519a0d3bf252a00e9ee9ca37a8dc42329aa427d8e",
-   "bytes": 293880
+   "datei": "mods/kalender-1f6be592a4.zip",
+   "sha256": "1f6be592a402aa946101d6b99d7c26daf7152a15cd911fe643811e84906469fd",
+   "bytes": 294153
   },
   {
    "id": "stoppuhr",
@@ -1353,9 +1353,9 @@
    "zeichen": "e916",
    "autor": "Adjutant",
    "schnittstelle": 1,
-   "datei": "mods/stoppuhr-0f75191543.zip",
-   "sha256": "0f751915436fd17b460ea870100814c8ebfe2e189c542517fca5b99afb46edd4",
-   "bytes": 199978
+   "datei": "mods/stoppuhr-15dc44ac9b.zip",
+   "sha256": "15dc44ac9b9ca819e4b8b50ef74293998d08d0eaceb9be48a407ef9c5a1b682d",
+   "bytes": 199980
   },
   {
    "id": "vormerken",
@@ -1372,8 +1372,8 @@
    "zeichen": "e724",
    "autor": "Adjutant",
    "schnittstelle": 1,
-   "datei": "mods/vormerken-f5ecc01b62.zip",
-   "sha256": "f5ecc01b6297df69c7d70eb04f359d6b54491c61b95fc7cf1ea90dd0168b1156",
+   "datei": "mods/vormerken-a5f4be81b7.zip",
+   "sha256": "a5f4be81b7535e3b0942a369c5b32e147f3d2ac9f24d3f2adfcd98b64d8b04bb",
    "bytes": 206663
   },
   {
@@ -2179,10 +2179,10 @@
    "violett"
   ]
  },
- "engine": "1.5.1",
+ "engine": "1.6.0",
  "setup": {
-  "datei": "Adjutant-Setup-1.5.1.exe",
-  "sha256": "4138810f9d9f3cc6e1599cb1046368dca04c5b47853f0e61cfbbd4653b4a6ec6",
-  "bytes": 1202993
+  "datei": "Adjutant-Setup-1.6.0.exe",
+  "sha256": "7c83f7b2ace477287d07f77ba6392e6f0c2b6d07830e78ba9b43bb53039801b6",
+  "bytes": 1205630
  }
 }
